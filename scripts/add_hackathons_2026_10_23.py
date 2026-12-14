@@ -1,4 +1,4 @@
-"""One-off, idempotent: add the hackathons from the user's Devpost profile (devpost.com/ysjain/challenges, read 2026-10-23)
+"""One-off, idempotent: add the hackathons from the user's Devpost profile (read 2026-10-23)
 to private/profile.json. Only what the user stated or Devpost shows; unconfirmed submissions stay internal_only."""
 import json
 import sys

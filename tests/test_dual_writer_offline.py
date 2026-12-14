@@ -142,7 +142,7 @@ class Tense(unittest.TestCase):
         self.assertEqual(_tense("Handed finalized specifications to developers"), "past")
         self.assertEqual(_tense("With the project team, wrote functional documents"), "past")
         self.assertEqual(_tense("Built Python services"), "past")
-        self.assertEqual(_tense("Audit campus floor plans in Archibus"), "present")
+        self.assertEqual(_tense("Audit floor plans in the facilities database"), "present")
         self.assertEqual(_tense("Test each developer build"), "present")
 
 

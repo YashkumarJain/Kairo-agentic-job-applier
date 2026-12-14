@@ -77,7 +77,7 @@ class Resolver(unittest.TestCase):
         self.assertEqual(A.rule(f("Gender", ["Male", "Female", "Decline To Self Identify"]), c)[1]["option"], "Decline To Self Identify")
         self.assertEqual(A.rule(f("Veteran Status", ["I am a protected veteran", "I am not a protected veteran", "I don't wish to answer"]), c)[1]["option"], "I am not a protected veteran")
         self.assertEqual(A.rule(f("What is your graduation date?", ["Earlier than Fall 2027", "Fall 2027", "Spring 2028"]), c)[1]["option"], "Fall 2027")
-        self.assertEqual(A.rule(f("What is your GPA", ["3.4 - 3.5 (out of 4.0)", "3.6 or above (out of 4.0)"]), c)[1]["option"], "3.6 or above (out of 4.0)")
+        self.assertEqual(A.rule(f("What is your GPA", ["3.4 - 3.5 (out of 4.0)", "3.6 or above (out of 4.0)"]), c)[1]["option"], "3.4 - 3.5 (out of 4.0)")
         self.assertEqual(A.rule(f("Will you require sponsorship for this internship?", ["Yes", "No"]), c)[1]["option"], "No")
         self.assertEqual(A.rule(f("Expected hourly rate", [], "text"), c)[1]["value"], "$29/hour")
         self.assertEqual(A.rule(f("Please select the country where you currently reside", ["Australia", "Canada", "United States"]), c)[1]["option"], "United States")

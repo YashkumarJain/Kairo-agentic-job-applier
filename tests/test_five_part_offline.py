@@ -49,7 +49,7 @@ class Parts(unittest.TestCase):
                                                    "built:proj.b"}), [])
 
     def test_ai_tone(self):
-        self.assertEqual(bp.ai_tone("Reviewed space-utilization records in Archibus."), [])
+        self.assertEqual(bp.ai_tone("Reviewed space-utilization records in the facilities database."), [])
         self.assertEqual(bp.ai_tone("Spearheaded a robust pipeline leveraging seamless APIs."),
                          ["leveraging", "robust", "seamless", "spearheaded"])
 

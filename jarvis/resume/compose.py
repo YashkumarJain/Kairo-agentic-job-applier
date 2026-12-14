@@ -34,7 +34,7 @@ SUMMARY_FACTS = {   # family -> clauses; each must pass the zero-fabrication gat
             "built PDF bank-statement imports with OCR fallback and duplicate handling"],
     "data_science": ["hand-labelled 1,594 real postings and measured 0.97 precision on 270 unseen postings",
                      "compared MLP, Gradient Boosting, AdaBoost, Bagging and Random Forest models"],
-    "data_eng": ["reconcile department survey spreadsheets against Archibus space records for 15-20 departments",
+    "data_eng": ["reconciled survey spreadsheets against a facilities database to correct outdated records",
                  "built PDF bank-statement imports with OCR fallback and duplicate handling"],
     "fullstack": ["co-developed a Flutter and Node.js/Express finance application with Supabase row-level security",
                   "built a FastAPI app that streams agent answers over SSE to a chat page"],

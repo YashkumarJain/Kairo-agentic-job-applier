@@ -92,7 +92,7 @@ def _grad_option(opts, y: int, m: int):
 
 
 def _gpa_option(opts, g: float):
-    """'3.6 or above (out of 4.0)', '3.4 - 3.5', '3.66' -> the option that contains this GPA (4.0 scale only)."""
+    """'3.6 or above (out of 4.0)', '3.4 - 3.5', '3.5' -> the option that contains this GPA (4.0 scale only)."""
     for o in opts:
         lo = o.lower()
         if "%" in lo or "canad" in lo:
@@ -364,11 +364,11 @@ def rule(f: dict, c: Ctx):
             return ans(option=o) if o else ("pend", "no graduation option clearly fits")
         return ans(value=txt)
     if re.search(r" gpa | grade point ", l):
-        g = float(edu.get("gpa") or 3.66)
+        g = float(edu.get("gpa") or 3.5)
         if opts:
             o = _gpa_option(opts, g)
             return ans(option=o) if o else ("pend", "no GPA option fits")
-        return ans(value=str(edu.get("gpa") or "3.66"))
+        return ans(value=str(edu.get("gpa") or "3.5"))
     if re.search(r"currently (enrolled|a student|pursuing)|are you a (current )?student|enrolled in an? .*(degree|program)|returning to school|remaining (in|after)", l):
         if opts and not _yes(opts):
             o = _pick(opts, ["master"])

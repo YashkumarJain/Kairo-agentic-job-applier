@@ -4,7 +4,7 @@ ATS rules this file enforces (each one fixes something found in the resumes that
   - no text boxes, shapes or drawings: section rules are paragraph borders (the sent files carried drawing anchors whose
     offsets showed up as numbers like '457200213720' in the extracted text)
   - one column, no tables; the date column is a right-aligned TAB STOP, so parsers read "Title<TAB>City | Dates"
-    instead of gluing them ("GPA: 3.66/4.00Dec 2027")
+    instead of gluing them ("GPA: 3.50/4.00Dec 2027")
   - standard headings (PROFESSIONAL EXPERIENCE, EDUCATION ...), degree written in full, 'Mon YYYY - Mon YYYY' dates
   - real Word bullets, Arial, body text 9 pt, nothing in headers/footers, clickable links as plain text + hyperlink
   - fills ONE page: every paragraph has an exact line height and its wrapping is measured with Arial character widths,

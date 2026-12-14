@@ -16,7 +16,7 @@ from tests.test_planner_offline import Calls, _ORIG, job, run  # noqa: E402
 from jarvis.llm import router  # noqa: E402
 
 ME = {"citizen_or_pr": False, "visa": "F-1", "authorized_via": "CPT", "sponsorship_now": False, "sponsorship_future": True,
-      "graduation": (2027, 12), "degree_level": "masters", "bachelor_year": 2022, "fulltime_years": 3.1, "gpa": 3.66,
+      "graduation": (2027, 12), "degree_level": "masters", "bachelor_year": 2022, "fulltime_years": 3.1, "gpa": 3.5,
       "available_terms": ["summer 2027"]}
 PHD = ("Minimum Qualifications\nCurrently has, or is in the process of obtaining, a Ph.D. degree in engineering, materials "
        "science, chemistry, physics, or related field, with a focus on battery technology\nIntent to return to full-time "

@@ -11,7 +11,7 @@ from jarvis.analysis.eligibility import check  # noqa: E402
 
 ME = {"citizen_or_pr": False, "visa": "F-1", "authorized_via": "CPT", "sponsorship_now": False, "sponsorship_future": True,
       "graduation": (2027, 12), "degree_level": "masters", "bachelor_year": 2022, "school": "USC", "fulltime_years": 3.1,
-      "gpa": 3.66, "available_terms": ["summer 2027"], "stem_degree": True}
+      "gpa": 3.5, "available_terms": ["summer 2027"], "stem_degree": True}
 
 
 def rules(text, title="Software Engineer Intern"):

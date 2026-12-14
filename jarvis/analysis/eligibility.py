@@ -478,7 +478,7 @@ def _long_range(s: str):
 def check(jd_text: str, answers: dict, title: str | None = None) -> dict:
     """answers: {'citizen_or_pr': False, 'visa': 'F-1', 'authorized_via': 'CPT', 'sponsorship_now': False,
                  'sponsorship_future': True, 'graduation': (2027, 12), 'degree_level': 'masters',
-                 optional: 'fulltime_years': 3.1, 'gpa': 3.66, 'available_terms': ['summer 2027']}
+                 optional: 'fulltime_years': 3.1, 'gpa': 3.5, 'available_terms': ['summer 2027']}
     title: the posting title (defaults to the first line of jd_text) - title-only signals such as '2028 Grads' or
     'PhD Intern' are checked on it."""
     findings: list[Finding] = []
