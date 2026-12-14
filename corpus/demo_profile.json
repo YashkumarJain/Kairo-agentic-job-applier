@@ -1,0 +1,336 @@
+{
+ "schema": "jarvis-profile-v1",
+ "note": "SYNTHETIC demo candidate for the public deployment. Not a real person. The user's real profile stays in private/ and is never deployed.",
+ "contact": {
+  "name": "Alex Rivera",
+  "email": "alex.rivera@example.com",
+  "location": "Los Angeles, CA"
+ },
+ "eligibility_profile": {
+  "citizen_or_pr": false,
+  "visa": "F-1",
+  "authorized_via": "CPT",
+  "sponsorship_now": false,
+  "sponsorship_future": true,
+  "graduation": [
+   2027,
+   12
+  ],
+  "degree_level": "masters",
+  "bachelor_year": 2022,
+  "school": "Example State University",
+  "fulltime_years": 2.0,
+  "gpa": 3.5,
+  "available_terms": [
+   "summer 2027"
+  ],
+  "stem_degree": true
+ },
+ "education": [
+  {
+   "id": "edu.ms",
+   "type": "education",
+   "status": "in_progress",
+   "institution": "Example State University",
+   "degree": "Master of Science in Computer Science",
+   "start": "2026-01",
+   "end": "2027-12",
+   "end_is_expected": true,
+   "coursework_current": [
+    "Machine Learning",
+    "Distributed Systems",
+    "Database Systems"
+   ]
+  },
+  {
+   "id": "edu.bs",
+   "type": "education",
+   "status": "completed",
+   "institution": "Example Institute of Technology",
+   "degree": "Bachelor of Technology in Computer Engineering",
+   "start": "2018-08",
+   "end": "2022-05"
+  }
+ ],
+ "experience": [
+  {
+   "id": "exp.acme",
+   "type": "experience",
+   "status": "completed",
+   "organization": "Acme Analytics",
+   "title": "Software Engineer",
+   "location": "Remote",
+   "start": "2022-07",
+   "end": "2025-07",
+   "bullets": [
+    {
+     "id": "exp.acme.b1",
+     "status": "completed",
+     "text": "Built Python and FastAPI services backed by PostgreSQL that served 12 internal dashboards for three business teams."
+    },
+    {
+     "id": "exp.acme.b2",
+     "status": "completed",
+     "text": "Automated weekly data-quality checks with pandas and SQL, cutting manual review from 6 hours to 1 hour per week."
+    },
+    {
+     "id": "exp.acme.b3",
+     "status": "completed",
+     "text": "Wrote 140 unit and integration tests with pytest and set up GitHub Actions CI for four repositories."
+    },
+    {
+     "id": "exp.acme.b4",
+     "status": "completed",
+     "text": "Partnered with product managers and analysts to gather requirements and document REST APIs for two client integrations."
+    }
+   ]
+  },
+  {
+   "id": "exp.datalab",
+   "type": "internship",
+   "status": "completed",
+   "organization": "Riverbend Data Lab",
+   "title": "Data Engineering Intern",
+   "employment_type": "internship",
+   "location": "Austin, Texas",
+   "start": "2021-05",
+   "end": "2021-08",
+   "bullets": [
+    {
+     "id": "exp.datalab.b1",
+     "status": "completed",
+     "text": "Built Python ETL jobs that loaded 2 million daily sensor records from CSV files into PostgreSQL with schema validation."
+    },
+    {
+     "id": "exp.datalab.b2",
+     "status": "completed",
+     "text": "Wrote SQL views and a small Flask dashboard that let analysts filter readings by site and week."
+    },
+    {
+     "id": "exp.datalab.b3",
+     "status": "completed",
+     "text": "Added data-quality checks for missing and duplicate rows and reported failures to Slack."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "proj.rag",
+   "type": "project",
+   "status": "completed",
+   "name": "Course Q&A Assistant",
+   "tech": [
+    "Python",
+    "LangChain",
+    "Chroma",
+    "React"
+   ],
+   "bullets": [
+    {
+     "id": "proj.rag.b1",
+     "status": "completed",
+     "text": "Built a retrieval-augmented question-answering app over 300 lecture notes with LangChain and Chroma, with citations to the source page."
+    },
+    {
+     "id": "proj.rag.b2",
+     "status": "completed",
+     "text": "Evaluated answers on 40 test questions and improved retrieval precision by tuning chunk size and top-k."
+    },
+    {
+     "id": "proj.rag.b3",
+     "status": "completed",
+     "text": "Deployed the assistant as a Docker container behind a FastAPI endpoint that streams answers to a React chat page."
+    }
+   ]
+  },
+  {
+   "id": "proj.vision",
+   "type": "project",
+   "status": "completed",
+   "name": "Defect Detection Model",
+   "tech": [
+    "PyTorch",
+    "OpenCV",
+    "Docker"
+   ],
+   "bullets": [
+    {
+     "id": "proj.vision.b1",
+     "status": "completed",
+     "text": "Trained a PyTorch image classifier on 8,000 labeled photos that reached 91% validation accuracy, packaged with Docker."
+    },
+    {
+     "id": "proj.vision.b2",
+     "status": "completed",
+     "text": "Compared three convolutional architectures against a baseline and reported per-class precision and recall to choose the deployed model."
+    },
+    {
+     "id": "proj.vision.b3",
+     "status": "completed",
+     "text": "Packaged inference as a REST API with FastAPI and documented setup so classmates could reuse it."
+    }
+   ]
+  },
+  {
+   "id": "proj.budget",
+   "type": "project",
+   "status": "completed",
+   "name": "Shared Budget App",
+   "subtitle": "Full-stack expense tracker",
+   "tech": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Express",
+    "PostgreSQL"
+   ],
+   "bullets": [
+    {
+     "id": "proj.budget.b1",
+     "status": "completed",
+     "text": "Built a React and TypeScript web app with a Node.js and Express API for splitting shared expenses among roommates."
+    },
+    {
+     "id": "proj.budget.b2",
+     "status": "completed",
+     "text": "Implemented JWT authentication and PostgreSQL row-level access so each user sees only their groups."
+    },
+    {
+     "id": "proj.budget.b3",
+     "status": "completed",
+     "text": "Wrote 60 Jest tests for the API and set up GitHub Actions to run them on every pull request."
+    }
+   ]
+  },
+  {
+   "id": "proj.forecast",
+   "type": "project",
+   "status": "completed",
+   "name": "Demand Forecasting Study",
+   "subtitle": "Course project",
+   "tech": [
+    "Python",
+    "pandas",
+    "scikit-learn",
+    "statsmodels"
+   ],
+   "bullets": [
+    {
+     "id": "proj.forecast.b1",
+     "status": "completed",
+     "text": "Compared ARIMA, gradient boosting and linear models for weekly retail demand on three years of public sales data."
+    },
+    {
+     "id": "proj.forecast.b2",
+     "status": "completed",
+     "text": "Engineered calendar and lag features with pandas and evaluated models with rolling-origin cross-validation."
+    },
+    {
+     "id": "proj.forecast.b3",
+     "status": "completed",
+     "text": "Wrote a report explaining error metrics and where each model failed for holiday weeks."
+    }
+   ]
+  },
+  {
+   "id": "proj.agent",
+   "type": "project",
+   "status": "completed",
+   "name": "Meeting Notes Agent",
+   "subtitle": "LLM tool-calling demo",
+   "tech": [
+    "Python",
+    "OpenAI API",
+    "LangGraph"
+   ],
+   "bullets": [
+    {
+     "id": "proj.agent.b1",
+     "status": "completed",
+     "text": "Built a LangGraph agent that turns meeting transcripts into action items and drafts follow-up emails for human approval."
+    },
+    {
+     "id": "proj.agent.b2",
+     "status": "completed",
+     "text": "Added JSON-schema validation of tool outputs and retries so malformed model responses never reached the user."
+    }
+   ]
+  }
+ ],
+ "leadership": [
+  {
+   "id": "lead.ta",
+   "type": "leadership",
+   "status": "completed",
+   "organization": "Example Institute of Technology",
+   "title": "Peer Mentor",
+   "bullets": [
+    {
+     "id": "lead.ta.b1",
+     "status": "completed",
+     "text": "Mentored 25 first-year students in weekly programming labs."
+    },
+    {
+     "id": "lead.ta.b2",
+     "status": "completed",
+     "text": "Ran review sessions on recursion and data structures before midterms."
+    }
+   ],
+   "location": "Austin, Texas",
+   "start": "2020-08",
+   "end": "2022-05"
+  },
+  {
+   "id": "lead.hack",
+   "type": "volunteering",
+   "status": "completed",
+   "organization": "Campus Hackathon",
+   "title": "Organizing Volunteer",
+   "location": "Austin, Texas",
+   "start": "2021-02",
+   "end": "2021-03",
+   "bullets": [
+    {
+     "id": "lead.hack.b1",
+     "status": "completed",
+     "text": "Coordinated check-in and mentor scheduling for 200 participants."
+    }
+   ]
+  }
+ ],
+ "publications": [],
+ "recognition": [
+  {
+   "id": "award.dean",
+   "type": "award",
+   "status": "completed",
+   "text": "Dean's List, Example Institute of Technology (2020, 2021)."
+  }
+ ],
+ "certifications": [
+  {
+   "id": "cert.aws",
+   "text": "AWS Certified Cloud Practitioner (2024)"
+  },
+  {
+   "id": "cert.ml",
+   "text": "Machine Learning Specialization (2023)"
+  }
+ ],
+ "skills": {
+  "evidence": {
+   "languages": "Python, SQL, JavaScript, TypeScript",
+   "frameworks": "FastAPI, React, LangChain, PyTorch, pandas",
+   "tools": "PostgreSQL, Chroma, Docker, Git, GitHub Actions, AWS"
+  },
+  "listed_without_evidence": [],
+  "planned_only": []
+ },
+ "forbidden_claims": [
+  {
+   "pattern": "\\bled\\b[^.;]{0,40}team of",
+   "why": "demo candidate never led a team"
+  }
+ ]
+}

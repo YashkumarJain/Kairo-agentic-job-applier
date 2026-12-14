@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font:13px system-ui,sans-serif;width:360px;margin:0;padding:12px;background:#06122a;color:#eaf2f7}
+h1{font-size:14px;margin:0 0 8px;letter-spacing:2px}h2{font-size:12px;margin:12px 0 4px;color:#ffb347;letter-spacing:1px}
+button{width:100%;padding:9px;margin:4px 0;border-radius:999px;border:1px solid #2b4a6a;background:#0c2140;color:#eaf2f7;font-weight:600;cursor:pointer}
+button.p{background:#00b7ff;color:#00121c;border-color:transparent}button.g{width:auto;padding:4px 10px;margin:4px 0 0;font-size:12px;background:#ff8a3d;color:#1a0d00;border:0}
+.m{color:#9fb6c8;font-size:12px}ul{padding-left:16px;max-height:200px;overflow:auto;margin:4px 0}li{margin:5px 0}
+.ok{color:#3ddc97}.no{color:#ffb347}.w{list-style:none;margin-left:-16px;padding:8px;border:1px solid #ff8a3d55;border-radius:10px}</style></head><body>
+<h1>KAIRO FILL</h1>
+<button id="test" class="p">Test on 3 jobs</button>
+<button id="all">Apply to all approved jobs</button>
+<button id="stop">Stop</button>
+<button id="fill">Fill this page</button>
+<p id="st" class="m">Fills 3 jobs at a time in a separate Kairo window. If one gets stuck (a CAPTCHA, a question), the filled tab stays open for you and shows up below. Workday jobs are not included yet.</p>
+<h2 id="wh" hidden>WAITING FOR YOU</h2><ul id="wait"></ul>
+<h2>RESULTS</h2><ul id="res"></ul>
+<script src="popup.js"></script></body></html>

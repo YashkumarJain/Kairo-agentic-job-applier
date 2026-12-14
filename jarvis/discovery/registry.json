@@ -1,0 +1,434 @@
+{
+ "note": "Seed list. Entries without verified_on are unverified until scripts/verify_registry.py confirms the board responds. New boards are added automatically when an ATS link is seen.",
+ "boards": [
+  {
+   "company": "Figma",
+   "ats": "greenhouse",
+   "token": "figma",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 139
+   }
+  },
+  {
+   "company": "Cloudflare",
+   "ats": "greenhouse",
+   "token": "cloudflare",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 433
+   }
+  },
+  {
+   "company": "Datadog",
+   "ats": "greenhouse",
+   "token": "datadog",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 435
+   }
+  },
+  {
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "token": "stripe",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 730
+   }
+  },
+  {
+   "company": "Airbnb",
+   "ats": "greenhouse",
+   "token": "airbnb",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 174
+   }
+  },
+  {
+   "company": "Robinhood",
+   "ats": "greenhouse",
+   "token": "robinhood",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 152
+   }
+  },
+  {
+   "company": "Discord",
+   "ats": "greenhouse",
+   "token": "discord",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 47
+   }
+  },
+  {
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "token": "databricks",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 895
+   }
+  },
+  {
+   "company": "Pinterest",
+   "ats": "greenhouse",
+   "token": "pinterest",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 156
+   }
+  },
+  {
+   "company": "Dropbox",
+   "ats": "greenhouse",
+   "token": "dropbox",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 18
+   }
+  },
+  {
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "token": "lyft",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 183
+   }
+  },
+  {
+   "company": "Reddit",
+   "ats": "greenhouse",
+   "token": "reddit",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 147
+   }
+  },
+  {
+   "company": "Instacart",
+   "ats": "greenhouse",
+   "token": "instacart",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 126
+   }
+  },
+  {
+   "company": "GitLab",
+   "ats": "greenhouse",
+   "token": "gitlab",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 232
+   }
+  },
+  {
+   "company": "Asana",
+   "ats": "greenhouse",
+   "token": "asana",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 103
+   }
+  },
+  {
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "token": "duolingo",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 63
+   }
+  },
+  {
+   "company": "Roblox",
+   "ats": "greenhouse",
+   "token": "roblox",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 263
+   }
+  },
+  {
+   "company": "Scale AI",
+   "ats": "greenhouse",
+   "token": "scaleai",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 182
+   }
+  },
+  {
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "token": "anthropic",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 656
+   }
+  },
+  {
+   "company": "Samsara",
+   "ats": "greenhouse",
+   "token": "samsara",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 263
+   }
+  },
+  {
+   "company": "Coinbase",
+   "ats": "greenhouse",
+   "token": "coinbase",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 226
+   }
+  },
+  {
+   "company": "Twitch",
+   "ats": "greenhouse",
+   "token": "twitch",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 46
+   }
+  },
+  {
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "token": "affirm",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 212
+   }
+  },
+  {
+   "company": "Brex",
+   "ats": "greenhouse",
+   "token": "brex",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 260
+   }
+  },
+  {
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "token": "mongodb",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 401
+   }
+  },
+  {
+   "company": "Elastic",
+   "ats": "greenhouse",
+   "token": "elastic",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 380
+   }
+  },
+  {
+   "company": "Palantir",
+   "ats": "lever",
+   "token": "palantir",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 310
+   }
+  },
+  {
+   "company": "Spotify",
+   "ats": "lever",
+   "token": "spotify",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 82
+   }
+  },
+  {
+   "company": "Plaid",
+   "ats": "lever",
+   "token": "plaid",
+   "verified_on": null,
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "error": "board_not_found"
+   }
+  },
+  {
+   "company": "OpenAI",
+   "ats": "ashby",
+   "token": "openai",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 813
+   }
+  },
+  {
+   "company": "Notion",
+   "ats": "ashby",
+   "token": "notion",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 129
+   }
+  },
+  {
+   "company": "Ramp",
+   "ats": "ashby",
+   "token": "ramp",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 167
+   }
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "token": "linear",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 29
+   }
+  },
+  {
+   "company": "Visa",
+   "ats": "smartrecruiters",
+   "token": "Visa",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 0
+   }
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "token": "ServiceNow",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 704
+   }
+  },
+  {
+   "company": "Bosch",
+   "ats": "smartrecruiters",
+   "token": "BoschGroup",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 1000
+   }
+  },
+  {
+   "company": "NVIDIA",
+   "ats": "workday",
+   "token": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 40
+   }
+  },
+  {
+   "company": "Salesforce",
+   "ats": "workday",
+   "token": "salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+   "verified_on": null,
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "error": "http_error"
+   }
+  },
+  {
+   "company": "Adobe",
+   "ats": "workday",
+   "token": "adobe.wd5.myworkdayjobs.com/external_experienced",
+   "verified_on": "2026-10-18",
+   "origin": "seed",
+   "last_check": {
+    "date": "2026-10-18",
+    "postings": 40
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+Score my resume against this job and tell me what to fix first.
+
+Resume:
+ALEX RIVERA
+Software Engineer | Los Angeles, CA | alex.rivera@example.com
+EDUCATION
+Example State University - Master of Science in Computer Science, Expected Dec 2027
+Example Institute of Technology - Bachelor of Technology in Computer Engineering, May 2022
+SKILLS
+Python, SQL, JavaScript, TypeScript, FastAPI, React, LangChain, PyTorch, pandas, PostgreSQL, Chroma, Docker, Git, GitHub Actions, AWS
+EXPERIENCE
+Acme Analytics - Software Engineer, Jul 2022 - Jul 2025
+- Built Python and FastAPI services backed by PostgreSQL that served 12 internal dashboards for three business teams.
+- Automated weekly data-quality checks with pandas and SQL, cutting manual review from 6 hours to 1 hour per week.
+- Wrote 140 unit and integration tests with pytest and set up GitHub Actions CI for four repositories.
+- Partnered with product managers and analysts to gather requirements and document REST APIs for two client integrations.
+PROJECTS
+Course Q&A Assistant
+- Built a retrieval-augmented question-answering app over 300 lecture notes with LangChain and Chroma, with citations to the source page.
+- Evaluated answers on 40 test questions and improved retrieval precision by tuning chunk size and top-k.
+Defect Detection Model
+- Trained a PyTorch image classifier on 8,000 labeled photos that reached 91% validation accuracy, packaged with Docker.
+
+Job:
+Forward Deployed Engineer Intern (Summer 2027)
+About the role: You will work directly with customers to deploy our AI platform into their workflows. You will build integrations, write production Python and TypeScript, and turn customer problems into shipped features.
+What you'll need:
+- Currently pursuing a BS, MS or PhD in Computer Science or a related field, graduating between Dec 2027 and Jun 2028
+- Strong programming skills in Python and TypeScript
+- Experience building REST APIs and data pipelines with SQL
+- Familiarity with LLMs, retrieval-augmented generation and evaluation
+- Excellent communication skills and comfort working with customers
+Nice to have:
+- Experience with Docker, Kubernetes and AWS or GCP
+- Prior internship or full-time software engineering experience
+We are an equal opportunity employer and consider applicants regardless of race, citizenship, or national origin.

@@ -1,0 +1,3575 @@
+{
+"source": "opensporks/resumes (CC0, 2,484 real resumes) + datasetmaster/resumes (MIT, 4,817 resumes); see DATASETS.md",
+"stats": {
+"real_bullets": 60694,
+"structured_lines": 38249,
+"strong_opener_share": 0.34,
+"weak_opener_share": 0.033,
+"length_words_all": {
+"p10": 7,
+"p50": 13,
+"p90": 24
+},
+"length_words_strong": {
+"p10": 7,
+"p25": 9,
+"p50": 12,
+"p75": 17,
+"p90": 23
+},
+"metric_share_strong": 0.147
+},
+"action_verbs_mined": [
+"achieved",
+"acquired",
+"addressed",
+"administered",
+"advised",
+"analyzed",
+"applied",
+"arranged",
+"assembled",
+"assessed",
+"assigned",
+"audited",
+"automated",
+"awarded",
+"balanced",
+"built",
+"calculated",
+"coached",
+"collaborated",
+"collected",
+"communicated",
+"compiled",
+"completed",
+"composed",
+"computed",
+"conducted",
+"configured",
+"consulted",
+"contacted",
+"contributed",
+"coordinated",
+"created",
+"cultivated",
+"defined",
+"delivered",
+"demonstrated",
+"deployed",
+"designed",
+"determined",
+"developed",
+"devised",
+"directed",
+"documented",
+"drafted",
+"earned",
+"educated",
+"encouraged",
+"enforced",
+"engaged",
+"enhanced",
+"ensured",
+"established",
+"evaluated",
+"examined",
+"exceeded",
+"executed",
+"expanded",
+"explained",
+"facilitated",
+"formulated",
+"fostered",
+"gathered",
+"generated",
+"guided",
+"hired",
+"identified",
+"implemented",
+"improved",
+"increased",
+"initiated",
+"inspected",
+"installed",
+"instructed",
+"integrated",
+"interviewed",
+"introduced",
+"investigated",
+"issued",
+"launched",
+"led",
+"leveraged",
+"liaised",
+"maintained",
+"managed",
+"mentored",
+"monitored",
+"negotiated",
+"observed",
+"obtained",
+"operated",
+"optimized",
+"organized",
+"partnered",
+"perfected",
+"performed",
+"planned",
+"prepared",
+"presented",
+"processed",
+"produced",
+"promoted",
+"proposed",
+"provided",
+"recognized",
+"recommended",
+"reconciled",
+"recorded",
+"recruited",
+"reduced",
+"reported",
+"represented",
+"researched",
+"resolved",
+"reviewed",
+"revised",
+"scheduled",
+"secured",
+"selected",
+"served",
+"spearheaded",
+"streamlined",
+"submitted",
+"supervised",
+"supported",
+"taught",
+"tested",
+"tracked",
+"trained",
+"updated",
+"verified",
+"wrote"
+],
+"weak_verbs": [
+"acted",
+"adhered",
+"answered",
+"assisted",
+"attended",
+"checked",
+"cleaned",
+"developing",
+"displayed",
+"employed",
+"entered",
+"experienced",
+"followed",
+"gained",
+"greeted",
+"handled",
+"helped",
+"informed",
+"interacted",
+"involved",
+"leading",
+"learned",
+"offered",
+"opened",
+"ordered",
+"participated",
+"placed",
+"played",
+"received",
+"responded",
+"review",
+"skilled",
+"started",
+"stocked",
+"transported",
+"traveled",
+"used",
+"utilized",
+"worked"
+],
+"top_openers": [
+[
+"developed",
+6256
+],
+[
+"conducted",
+3743
+],
+[
+"implemented",
+3599
+],
+[
+"automated",
+3331
+],
+[
+"optimized",
+3259
+],
+[
+"managed",
+3039
+],
+[
+"created",
+2621
+],
+[
+"performed",
+2280
+],
+[
+"designed",
+2103
+],
+[
+"ensured",
+1962
+],
+[
+"collaborated",
+1956
+],
+[
+"built",
+1828
+],
+[
+"utilized",
+1735
+],
+[
+"deployed",
+1613
+],
+[
+"enhanced",
+1609
+],
+[
+"integrated",
+1579
+],
+[
+"perfected",
+1575
+],
+[
+"responsible",
+1351
+],
+[
+"i",
+1057
+],
+[
+"provided",
+1052
+],
+[
+"worked",
+1019
+],
+[
+"maintained",
+929
+],
+[
+"assisted",
+874
+],
+[
+"prepared",
+668
+],
+[
+"provide",
+569
+],
+[
+"manage",
+489
+],
+[
+"coordinated",
+480
+],
+[
+"assist",
+468
+],
+[
+"maintain",
+444
+],
+[
+"led",
+367
+],
+[
+"served",
+362
+],
+[
+"prepare",
+358
+],
+[
+"established",
+335
+],
+[
+"develop",
+334
+],
+[
+"trained",
+327
+],
+[
+"work",
+327
+],
+[
+"reviewed",
+324
+],
+[
+"supervised",
+323
+],
+[
+"monitored",
+320
+],
+[
+"identified",
+312
+],
+[
+"analyzed",
+281
+],
+[
+"successfully",
+278
+],
+[
+"completed",
+273
+],
+[
+"processed",
+259
+],
+[
+"create",
+258
+],
+[
+"perform",
+255
+],
+[
+"organized",
+251
+],
+[
+"planned",
+247
+],
+[
+"directed",
+235
+],
+[
+"oversaw",
+233
+],
+[
+"ensure",
+227
+],
+[
+"handled",
+221
+],
+[
+"lead",
+217
+],
+[
+"researched",
+214
+],
+[
+"participated",
+213
+],
+[
+"review",
+208
+],
+[
+"communicated",
+198
+],
+[
+"helped",
+196
+],
+[
+"used",
+194
+],
+[
+"promoted",
+190
+]
+],
+"exemplars": [
+{
+"text": "Created and configured Work centers, Dashboards, and Interaction Hubs for HCM,and Financials using PeopleSoft 9.2 PeopleTools framework",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Dashboard",
+"PeopleSoft"
+]
+},
+{
+"text": "Led a team of five employees including first level support located in Gurgaon, India to provide production security issue resolution",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Issue resolution",
+"Security"
+]
+},
+{
+"text": "Provided support for AS/400 Mainframe, E-Procurement, PeopleSoft, VPN connectivity, Blackberry, and other applications",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"PeopleSoft",
+"VPN"
+]
+},
+{
+"text": "Implemented new MPLS network and Phone system saving the company 180k a year",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Provided first level help desk IT support in a 300 user environment spanning over 15 remote sites",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Help desk",
+"IT support"
+]
+},
+{
+"text": "Served as a technical lead and a tier 2 escalation resource for multiple applications and operating systems",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Operating Systems"
+]
+},
+{
+"text": "Provided remote and local support to an employee base of over 7000 employees, contractors, and consultants",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Managed the network operations center, which serviced upwards of 100 clients over multiple geographic locations with",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Implemented Service Now, ITIL Active Directory and Office 365 for the agency",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"ITIL"
+]
+},
+{
+"text": "Developed and taught project management classes and have acted as mentor to over 100 project managers in the last 15 years",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Mentorship",
+"Project management"
+]
+},
+{
+"text": "Created several tools using Visual Basic and SQL to assist over 80+ Housing Specialists improve accuracy of data files needed for mandatory reporting to the federal government",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"SQL"
+]
+},
+{
+"text": "Directed staff of 7 IT professionals comprising of an IT Manager, Network Administrator, Programmer,",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Directed supervision of 6 IT staff including a Network Administrator, 2 IT trainers and 3 Helpdesk Analyst",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking",
+"Supervision"
+]
+},
+{
+"text": "Increased system uptime from 80% to over 99% by implementing new Hyper-V virtual servers/DFS with no downtime",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Hyper-v"
+]
+},
+{
+"text": "Spearheaded major, year-long initiative to plan, design, build, and implement an ETL commission database system utilizing SQL databases and ASP.Net, including data analysis reporting that recovered more than $2.5M in \"lost\" commissions",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Asp.net",
+"Data analysis",
+"Databases",
+"ETL",
+"SQL",
+"SQL databases"
+]
+},
+{
+"text": "Improved accuracy, more than doubled efficiency from 35% to 87%, and increased cost savings from $250/quarter to $2,500/quarter by developing an automated script for retrieving data from an outside server",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Maintained over 99.9% uptime for entire Windows server infrastructure including satellite control systems, imagery production systems, email, and communications servers, and all file and document management servers",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Communication",
+"Control Systems",
+"Document management",
+"Production systems",
+"Windows server"
+]
+},
+{
+"text": "Managed eight person team of Help Desk Engineers, Network Administrators, Network Engineers, and Telecommunications Administrators",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Help desk",
+"Networking"
+]
+},
+{
+"text": "Maintained over 99.9% uptime for entire network and communications systems including real-time trading systems, wire systems, and numerous financial systems",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Communication",
+"Financial systems",
+"Networking"
+]
+},
+{
+"text": "Provided professional consulting services to multiple Fortune 500 Companies in Investments, Banking, Finance and Insurance areas",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Directed and managed the entire IT operations for a commercial real estate investment company with over 15 locations throughout the U.S",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"IT operations",
+"Real estate"
+]
+},
+{
+"text": "Obtained all mission related certification required for the application services provider, within the 24x7 technical support tier",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Technical support"
+]
+},
+{
+"text": "Delivered local and remote Tier 1 IT support for hardware and software to company personnel",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"IT support"
+]
+},
+{
+"text": "Managed unit's SharePoint site, control access, developed and established policies and accounts, trained users Supervisor: William Cook (254-287-6841) Okay to contact this Supervisor: Yes",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"SharePoint"
+]
+},
+{
+"text": "Added targets to OEM 13c and used OEM 13c to\nmonitored databases",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases"
+]
+},
+{
+"text": "Installed and upgraded databases from MySQL 5.6 to 5.7\nand implemented mysqld_multi for better performance",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"MySQL"
+]
+},
+{
+"text": "Generated ASH, ADDM and AWR Reports using OEM from Oracle 10g, 11g and 12c database and analyzed the reports for Oracle wait events, time consuming SQL queries, tablespace growth, and database growth",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"Oracle",
+"SQL",
+"SQL queries"
+]
+},
+{
+"text": "Planned and implemented high availability solutions such as Real Application Cluster (RAC) in Oracle 11gR2 Grid and 10g on ASM and ACFS file systems",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"ASM",
+"High availability",
+"Oracle"
+]
+},
+{
+"text": "Installed Oracle 10g, 11g and 12c software and created multiple databases including Plug-able and container databases in oracle 12c",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"Oracle"
+]
+},
+{
+"text": "Installed SQL Server EE 2012 on windows and created databases, triggers, tables, procedures, functions and database diagrams",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"SQL",
+"Sql server",
+"Windows"
+]
+},
+{
+"text": "Maintained Physical, Logical, Active standby databases supported by Data guard on Oracle 11g, and 10g RAC servers for the purpose of disaster recovery procedures",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"Disaster recovery",
+"Oracle"
+]
+},
+{
+"text": "Planned and applied PSU/CPU patches and upgraded multiple databases from 10g to 11g",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases"
+]
+},
+{
+"text": "Analyzed process data from newly revamped furnace to improve efficiency of long-term performance monitoring plan by over 50%",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Performance monitoring"
+]
+},
+{
+"text": "Improved 40% Reliability/uptime performance and cost reduction efforts for the production units",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Cost reduction"
+]
+},
+{
+"text": "Provided on-site technical support for Windows 2003 and 2008 servers, workstations, laptops, Blackberries, and iPhones",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Technical support",
+"Windows"
+]
+},
+{
+"text": "Migrated to Exchange 2007 SCR from Exchange 2003 with PowerShell and DAS",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"PowerShell"
+]
+},
+{
+"text": "Designed and implemented the first ever wireless network on campus, which I administered and upgraded through three different platform changes over the course of thirteen years",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking",
+"Wireless"
+]
+},
+{
+"text": "Planned and administered the campus upgrade initiatives from Windows 98 to Windows XP, Windows XP to Windows 7, and numerous Mac OS and iOS version upgrades",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"IOS",
+"Windows"
+]
+},
+{
+"text": "Implemented and maintained a SQL Cluster in a Microsoft 2003 Server environment",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"SQL"
+]
+},
+{
+"text": "Managed and supported Novell 4.x and 5.x Servers, Windows NT 4.0 and Windows 2000 Servers, Citrix",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Windows"
+]
+},
+{
+"text": "Implemented a database migration plan from MS SQL Server 6.5 to 2000, which included maintenance schedules and archiving",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"SQL",
+"Sql server"
+]
+},
+{
+"text": "Developed sales and marketing strategy and directly managed over 15 full-time and part-time staff",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Marketing strategy"
+]
+},
+{
+"text": "Managed a staff of ten IT support staff, which provided support for all users employed within Ogilvy North American offices",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"IT support"
+]
+},
+{
+"text": "Provided level I, II, and III IT support as a Regional System Manager for other 400 workstations, across multiple Coast Guard campus, at remote field stations, and for facilities on ships",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"IT support"
+]
+},
+{
+"text": "Taught graduate courses in (1) Data Communication, Networks and Distributed Processing; (2) Computer Concepts and Programming Tools; (3) Relational Databases",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Communication",
+"Databases",
+"Networking",
+"Programming",
+"Relational databases"
+]
+},
+{
+"text": "Reduced compensation costs by nearly $1MM through offshore utilization; Retooled legacy JDE personnel for inclusion on the SAP ERP team",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Compensation",
+"SAP",
+"Sap erp"
+]
+},
+{
+"text": "Provided consultative support to projects being executed in Belgium (APO) and Singapore (R/3)",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"R"
+]
+},
+{
+"text": "Completed successfully, on time and on budget, several large-scale implementations of Oracle's ERP suite of applications for Fortune 100 clients",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"ERP",
+"Oracle"
+]
+},
+{
+"text": "Implemented and managed a Tsumani 5 GHz Point to Point, 100TX base full duplex wireless broadband system between Corp",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Wireless"
+]
+},
+{
+"text": "Reduced overall network bandwidth costs over 15%, through ISP consolidation and management",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Administered several enterprise servers running a mixed environment including Sun Solaris, Red Hat Linux, FreeBSD, SCO Unix, and Windows NT/2000",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Linux",
+"Red hat",
+"Unix",
+"Windows"
+]
+},
+{
+"text": "Selected to attend a 15 week IBM Emerging Leaders workshop that included training in breakthrough thinking, team building, team performance, and managing multiple priorities",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Team building"
+]
+},
+{
+"text": "Designed and developed UNIX login reauthorization program using C, Shell Scripting, Oracle, and web development resulting in approximately 40,000 unused or unauthorized UNIX logins to be cleared from servers",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"C",
+"Oracle",
+"Shell scripting",
+"Unix",
+"Web development"
+]
+},
+{
+"text": "Developed and implemented procedures that reduced in-house database problem tickets by 60%, job failures by 80% and on-call support issues by 80%",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"On-call support"
+]
+},
+{
+"text": "Developed a Java-based SDK and driver software for making the card reader, PUA-310V-0/M2U2/Y4 to work on Linux environment",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Java",
+"Linux",
+"SDK"
+]
+},
+{
+"text": "Developed the entire MRP (Machine Readable Passport) Reading Module both backend and frontend by utilizing Java 1.7 and Java Swing",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Java",
+"MRP"
+]
+},
+{
+"text": "Achieved an overall increment of 30% in efficiency by migrating the company's infrastructure to AWS cloud",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"AWS",
+"AWS cloud"
+]
+},
+{
+"text": "Created an EC2 instance with Windows AMI to host an application on virtual machine\nWAN network deployment for a multinational organization using Cisco Packet Tracer Fall 2018",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Cisco",
+"Networking",
+"WAN",
+"Windows"
+]
+},
+{
+"text": "Secured the application by providing features like AES encryption, SHA 256, MD5 and symmetric key method",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Encryption"
+]
+},
+{
+"text": "Reduced physical servers from 50 to 4 and streamlined disaster recovery processes",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Disaster recovery"
+]
+},
+{
+"text": "Coordinated the planning and migration to MPLS network for 8 sites, including upgrades of all routers, switches and network equipment",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Installed and configuring Barracuda Spam & Virus Firewalls resulting in the reduction of Spam by 40%",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Firewalls"
+]
+},
+{
+"text": "Provided network and desktop support to over 800 users Provided technical support to all offices of the S.B.A",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking",
+"Technical support"
+]
+},
+{
+"text": "Performed 2 full system upgrades and managed all budget and aspects of project surrounding upgrade",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"System upgrades"
+]
+},
+{
+"text": "Managed all project aspects around installation of IMNET Electronic Medical Record software on an MS SQL 7.0 based database",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"SQL"
+]
+},
+{
+"text": "Generated and maintained training records in Access Training Database for 150+ end users",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases"
+]
+},
+{
+"text": "Created and maintained SAP User Master Records for over 150 end users",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"SAP"
+]
+},
+{
+"text": "Updated the entire application by using new Visual Studio 2013 template which make use of Bootstrap CSS by changing the master pages",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"CSS",
+"Visual studio"
+]
+},
+{
+"text": "Installed and configured Infor Enterprise Asset Management 11.1 application and SQL Server database",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Asset management",
+"Databases",
+"SQL",
+"Sql server"
+]
+},
+{
+"text": "Developed management reports using GQL\\User and Sybase SQL Server database in OS/2 environment",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Databases",
+"SQL",
+"Sql server"
+]
+},
+{
+"text": "Documented help desk tickets/resolutions, and provided overall assistance in daily administration of a Novell Netware 4.11 Network",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Help desk",
+"Networking"
+]
+},
+{
+"text": "Designed and developed the process to collect and track $29M in IT-Sourcing Business Case Multi Year Savings",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Business case"
+]
+},
+{
+"text": "Led acquisition of two Commercial off the Shelf software for AIT, 50% below whole sale by successful negotiation and package order reconfiguration",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Negotiation"
+]
+},
+{
+"text": "Directed the validation 15 small projects ($50K or less) within 12 months leveraging onshore and offshore staffs following full QA Testing Lifecycle",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"QA testing"
+]
+},
+{
+"text": "Established the 1st automation infrastructure using Rational Software and base line regression test bed for Prudential's Annuities Technology line of business",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Reduced database table seeding QA validation by 75% in QA, UAT and Production environment by developing and implementing excel macro comparison tools to validate data accuracy",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Data accuracy",
+"Databases",
+"Excel",
+"UAT"
+]
+},
+{
+"text": "Built a Cyclic Redundancy Check automated script that save 4 person hours on each execution by launching 100 application screens that executed initiation modules",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Supervised all Computer Information Systems faculty, staff and adjunct instructors for all three sites in Region 2, hardware/software troubleshooting and support",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Software troubleshooting",
+"Troubleshoot"
+]
+},
+{
+"text": "Designed and implemented PC and laptop re-imaging process to lower operating system installation and configuration from 14 hours down to 1 1/2 hours per computer",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Operating Systems"
+]
+},
+{
+"text": "Served as Lead IT Specialist providing computer, networking and peripheral support to ATEC Headquarters QIP's in RTC, DTC and JITC (2014)",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Implemented process within external ERP portal to monetize 1000's of vendors to generate lean revenue based on financial and",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"ERP",
+"Lean"
+]
+},
+{
+"text": "Spearheaded national RFP bids of multi-million-dollar procurement deals with several Fortune 500 retail, medical, and education",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Procurement"
+]
+},
+{
+"text": "Recognized as 1 of top 4 agents, promoted twice for excellent customer service",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Agents"
+]
+},
+{
+"text": "Provided instruction to students enrolled in the CISAC 35L/97B course, using various methods, to include: formal platform instruction, practical exercises, demonstrations, automated presentations, test administration, test reviews",
+"category": "INFORMATION-TECHNOLOGY",
+"skills": [
+"Automation",
+"Presentations"
+]
+},
+{
+"text": "Led team developing Help Desk, supporting LAN network and end-user client base of +250, end result was launch of a 24/7 Market Call Center for support",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Help desk",
+"Lan",
+"Networking"
+]
+},
+{
+"text": "Reduced over 45% costs of IT Operations by implementing processes, methodologies and procedures based on industry standards",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"IT operations"
+]
+},
+{
+"text": "Developed quality assurance program that reduced warranty calls by thirty percent in the first two months",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Quality assurance"
+]
+},
+{
+"text": "Spearheaded the transition from manual to electronic systems, driving 5% cost reduction",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Cost reduction"
+]
+},
+{
+"text": "Built and managed strong vendor relationships to support event logistics; increased vendor network by 20%, negotiating favorable contracts to maximize profitability",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Logistics",
+"Networking"
+]
+},
+{
+"text": "Provided strategic leadership of operations at 2 retail locations, including production, performance, quality and service management",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Leadership",
+"Service management"
+]
+},
+{
+"text": "Trained 56 Dealerships in best practices for the following: online sales, market penetration, business modeling, ROI on Outside Sales",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Best practices"
+]
+},
+{
+"text": "Prepared a region of 16 branches for audit by performing a Quarterly Risk Assessment to ensure all internal controls were adequate",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Audit",
+"Internal controls",
+"Risk assessment"
+]
+},
+{
+"text": "Coordinated talented team of 8 committed to development and retention of profitable client base",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Committed"
+]
+},
+{
+"text": "Demonstrated strong leadership by recruiting, training and managing more than 20 employees",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Leadership",
+"Recruiting"
+]
+},
+{
+"text": "Created and managed new social media profiles for Drycon Carpets Nashville and within 3 months they",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Social media"
+]
+},
+{
+"text": "Negotiated and saved 15% on purchase cost of new welding machineries valuing $7.5 million",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Welding"
+]
+},
+{
+"text": "Led team of 20 people of Terex and Sunag for marketing, positioning and pricing strategy",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Pricing strategy"
+]
+},
+{
+"text": "Hired and supervised crew of 7 for Product development of 2.5 HP engine",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Product development"
+]
+},
+{
+"text": "Promoted and install 1st ever wireless restaurant order management software solution in India via touch-pad devices",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Order management",
+"Wireless"
+]
+},
+{
+"text": "Achieved quarterly target of $2 million in the first month of product launch",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Product launch"
+]
+},
+{
+"text": "Achieved positive financial results on the successful integration of Bay Area operations, reducing overhead through technology and best practices for improvement of over $300,000 in Bay Area net profit",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Best practices",
+"Integrations"
+]
+},
+{
+"text": "Conducted benefits administration for up to 100 benefit-eligible employees of IBM until payments began",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Benefits administration"
+]
+},
+{
+"text": "Led a department consisting of two AVP's, ten managers, one business training consultant and 120 FTE that consisted of single points of contact and underwriters",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Leveraged new product offering to win performance recognition from senior management for commitments of over $200,000 per year in new business",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Committed"
+]
+},
+{
+"text": "Achieved 125% of quota within the first year for sales of custom software development services.Cold and warm called 30 new and existing accounts per day",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Software development"
+]
+},
+{
+"text": "Managed five technical sales representatives, four inside sales people in South & North Carolina",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Technical sales"
+]
+},
+{
+"text": "Conducted research for Portfolio Managers on portfolio investments including analyses of 10-K and 10-Q reports",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Research"
+]
+},
+{
+"text": "Managed business development and creative marketing opportunities for over 60 NBA professional athlete clients for the 2nd highest grossing sports marketing agency in the US",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Business development",
+"Creative"
+]
+},
+{
+"text": "Generated several new accounts by implementing effective networking and marketing strategies increasing sales to $120M while maintaining targeted profit metrics",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Developed the initial sales strategy to propel new revenue at 20% year over year growth rate for the Interconnect and Systems Solution divisions while maintaining 8% profit targets",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Sales strategy"
+]
+},
+{
+"text": "Maintained high average (90-95%) audit stores compared to the company average (82%)",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Evaluated and supported 21 initiatives across various regions nationwide, including the Native American Tribal Lands & AARP/Fannie Mae Collaborative Housing Initiatives, and Center for Community Self-Help",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Collaboration"
+]
+},
+{
+"text": "Managed business analytics, quarterly forecast, annual contract, consumption report and budget for two brands with a combined GR of $150MM",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Analytics",
+"Business analytics"
+]
+},
+{
+"text": "Reduced crewing from 19 employees to 12, and developed the department's coordinator position to empower the work force to enter leadership roles",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Leadership"
+]
+},
+{
+"text": "Created Yuban 2012 Integrated Marketing Campaign brief in collaboration with the agency, incorporating new consumer learnings to develop new SVC target to include Hispanics",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Collaboration"
+]
+},
+{
+"text": "Recruited five retail chains within 2 months representing 167 store locations, to commit to purchasing the client's software product and collaborate on its features, with the product is still in beta",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Collaboration"
+]
+},
+{
+"text": "Secured $250,000 Wal-Mart deal to provide CMS software license to power Wal-Mart's mobile music and games offerings, resulting in monthly licensing fees of $20,000/month",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"CMS",
+"Licensing"
+]
+},
+{
+"text": "Added additional billing consultants in the first month representing 25% of the company revenue",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Billing",
+"Consulting"
+]
+},
+{
+"text": "Added 10 additional billing consultants in just 9 months representing 25% of the company revenue",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Billing",
+"Consulting"
+]
+},
+{
+"text": "Analyzed and reduced import, export costs by 15% by implementing various cost control measures and negotiating with various freight forwarders and trucking firms",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Cost control"
+]
+},
+{
+"text": "Managed off-site employees - customer support, accountant and inventory control supervisor.Trained 12 new employees (accountant and logistics personnel) for U.S. operations",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Customer support",
+"Inventory control",
+"Logistics"
+]
+},
+{
+"text": "Built personal network of over 1,000 life science investors, life science entrepreneurs, investment banks, family offices, and big pharma/med-tech executives",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Built and implemented an inventory tracking system to streamline operations leading to a 30% reduction in production delays",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Inventory tracking"
+]
+},
+{
+"text": "Created an automated system that crawled three-hundred scientific journals gathering contact information of authors",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Created a strategic sales plan that allowed product development to increase in profit margins by more than 14%",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Product development"
+]
+},
+{
+"text": "Implemented in house marketing design for brochures, posters, articles, flyers, newsletters, e-marketing, social media/web page content which saved over $10,000 annually",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Social media"
+]
+},
+{
+"text": "Developed relationships with new and existing members to identify their financial needs, and assist in selection of appropriate financial products and services resulting in new loan growth by 15%",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Financial products"
+]
+},
+{
+"text": "Implemented formal daily training and professional development on sales and service principles that improved the accuracy and focus of sales efforts while building leadership capabilities in managers; driving revenue growth 25%",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Leadership",
+"Professional development",
+"Revenue growth"
+]
+},
+{
+"text": "Implemented and managed 3rd party digital marketing partners; fostering increased sales over 100% in first year",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Digital marketing"
+]
+},
+{
+"text": "Engineered a creative and quality music festival run by a volunteer staff and attended by over 300 participants from southeast Michigan",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Creative"
+]
+},
+{
+"text": "Analyzed BI data of similar projects and reduced implementation and delivery time by 22% by introducing additional station for bottle neck processes and dividing inspection stage in to steps",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Developed company wide incentive performance plan which motivated staff and resulted in a 200% increase in sales",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Motivated"
+]
+},
+{
+"text": "Performed statistical analysis on survey research concerning the educational preferences of students born post 1982 in comparison with students of other age groups",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Research",
+"Statistical analysis"
+]
+},
+{
+"text": "Designed and implemented strategic sales plan including new product development; increasing sales by over 20%",
+"category": "BUSINESS-DEVELOPMENT",
+"skills": [
+"Product development"
+]
+},
+{
+"text": "Researched departmental systems to improve business process improvement resulting in $300k yearly saving",
+"category": "CONSULTANT",
+"skills": [
+"Process improvement"
+]
+},
+{
+"text": "Prepared and filed IRS Form 5500 series reporting Prepared all required plan compliance testing including ADP/ACP testing, top heavy testing, annual additions testing, minimum coverage testing and other required discrimination testing",
+"category": "CONSULTANT",
+"skills": [
+"ADP"
+]
+},
+{
+"text": "Directed and conducted internal audits at 61 locations and corporate headquarters functions",
+"category": "CONSULTANT",
+"skills": [
+"Internal audit"
+]
+},
+{
+"text": "Managed Audit Department and conducted audits at 19 foreign subsidiaries and 21 U.S",
+"category": "CONSULTANT",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Developed a Lotus 123 project to manage resources for the project management team",
+"category": "CONSULTANT",
+"skills": [
+"Project management"
+]
+},
+{
+"text": "Provided health education, case management and support to 300+ patients diagnosed with cancer, their families and care providers resulting in significantly fewer hospitalizations and reduced costs for care amongst supported patients",
+"category": "CONSULTANT",
+"skills": [
+"Case management"
+]
+},
+{
+"text": "Identified equipment needs, worked with principal investigator to develop data collection/information management system, compiled and delivered data collection packets, and on biweekly basis made purchase requests averaging $100",
+"category": "CONSULTANT",
+"skills": [
+"Data collection"
+]
+},
+{
+"text": "Completed migration from OCS 2007 R2 300 user deployment to on-premise Lync 2010 deployment for 25K user capacity with IM, presence, group chat, federation, PIC, audio-video collaboration and Cisco/Tandberg integration functionality",
+"category": "CONSULTANT",
+"skills": [
+"Cisco",
+"Collaboration",
+"Integrations"
+]
+},
+{
+"text": "Designed Lync 2013 architecture and completed Polycom integration with RMX and DMA infrastructure",
+"category": "CONSULTANT",
+"skills": [
+"Integrations"
+]
+},
+{
+"text": "Generated increased revenue of 45% by acquiring and upselling these clients: Codank Software, Checkpoint Technologies, Security Guard Exchange, Lowes, Mercedes Benz, Toyota, and Bank of America",
+"category": "CONSULTANT",
+"skills": [
+"Security"
+]
+},
+{
+"text": "Implemented a lean sequence scheduling methodology, reducing inventories by 40%, and reducing operating costs by $1 million, while initiating JIT protocols with steel suppliers",
+"category": "CONSULTANT",
+"skills": [
+"Lean"
+]
+},
+{
+"text": "Established process improvement program for a major farm equipment and machinery manufacturer, increasing annual throughput by $35,000,000",
+"category": "CONSULTANT",
+"skills": [
+"Process improvement"
+]
+},
+{
+"text": "Initiated continuous improvement processes for a cellophane manufacturer, increased profits by $9,000,000",
+"category": "CONSULTANT",
+"skills": [
+"Continuous improvement"
+]
+},
+{
+"text": "Implemented major process improvements at plants resulting in a 350-employee reduction by installing advanced manufacturing technology, a $13,500,000 savings",
+"category": "CONSULTANT",
+"skills": [
+"Process improvement"
+]
+},
+{
+"text": "Provided tier 1-3 technical and application support for 60 headquarters staff and 900 remote medical staff users. 2,000 website users with account creation, updating of accounts and issues with website",
+"category": "CONSULTANT",
+"skills": [
+"Application support"
+]
+},
+{
+"text": "Reviewed reports created by consultants as part as the QA process to maintain a 95% or better score",
+"category": "CONSULTANT",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Provided Tier 1 technical support to 300 end users with hardware, software, and application problems",
+"category": "CONSULTANT",
+"skills": [
+"Technical support"
+]
+},
+{
+"text": "Performed commercial aircraft (MD 80, MD 11) jet engine installations, testing and inspection",
+"category": "CONSULTANT",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Resolved more than 2,000 network disruptions during our 2012 contract, resulting in decreased impact on customer revenues",
+"category": "CONSULTANT",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Led accounting and operations team of 10 professionals while preparing financial statements, sales commission reports, payroll, cost reports, budgets, and financial forecasts",
+"category": "CONSULTANT",
+"skills": [
+"Financial statements"
+]
+},
+{
+"text": "Researched SAP CRM 3.0, CRM7.0 and ECC6.0 system issues and documented opportunities for improvement",
+"category": "CONSULTANT",
+"skills": [
+"CRM",
+"SAP"
+]
+},
+{
+"text": "Managed SAP CRM6.0 and CRM7.0 skill group, escalation rule changes, service profiles, BP profile and categorization schema changes for maintenance and enhancement",
+"category": "CONSULTANT",
+"skills": [
+"SAP"
+]
+},
+{
+"text": "Provided MS Office 2010 & Windows 7 deployment consulting support to package installation and support application patch updates via SMS and other enterprise deployment tools",
+"category": "CONSULTANT",
+"skills": [
+"Consulting",
+"MS office",
+"Windows"
+]
+},
+{
+"text": "Defined ICD-9 to ICD-10 mapping process using GEMs (General Equivalency Mapping) crosswalk file Interacted with surgeons, doctors and nurses regarding equipment or app crashes in OR",
+"category": "CONSULTANT",
+"skills": [
+"Icd-10"
+]
+},
+{
+"text": "Expanded to include Readiness Groups, a unique and effective way to prepare 90+ consultants internationally for a large new wave of technology, increasing billable utilization amongst all client solutions focused consultants",
+"category": "CONSULTANT",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Architected and led Windows 7 deployment at a large international financial institution for 85,000 machines",
+"category": "CONSULTANT",
+"skills": [
+"Windows"
+]
+},
+{
+"text": "Created a 3 year Workstation Transformation Roadmap for a large client to streamline processes, improve end to end user experiences, implement Windows 8/Windows to Go/ConfigMgr 2012/App-V/profile management/data backup, and cut costs",
+"category": "CONSULTANT",
+"skills": [
+"Backup",
+"Go",
+"User experience",
+"Windows"
+]
+},
+{
+"text": "Implemented a virtual test lab in VMware View for sponsor testing and Windows 7 compatibility testing, decreasing application issues in production by 30%",
+"category": "CONSULTANT",
+"skills": [
+"Vmware",
+"Windows"
+]
+},
+{
+"text": "Provided Level 3 technical support for engineers and geoscientists around the world",
+"category": "CONSULTANT",
+"skills": [
+"Technical support"
+]
+},
+{
+"text": "Developed a program to automate SMS deployment which resulted in over $200,000 in annual savings and increased customer satisfaction due to faster application delivery",
+"category": "CONSULTANT",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Managed the Conflict Resolution team and reduced manpower on team from 5 to 1 through strict process and best practice design, saving over $300,000 in contractor costs during the XP rollout project",
+"category": "CONSULTANT",
+"skills": [
+"Conflict resolution"
+]
+},
+{
+"text": "Implemented a Recycle Coordinator Queue to perform root-cause analysis which cut costly application failures in production from 80% to 20% in a matter of 2 months resulting in savings of over $280,000",
+"category": "CONSULTANT",
+"skills": [
+"Root cause analysis"
+]
+},
+{
+"text": "Managed Compensation & Benefits for 1300 employees at L'Oreal India Pvt Ltd which consist brands such as Keratase, Matrix, Kielhs, Lancôme, Maybelline, L'Oreal Paris",
+"category": "CONSULTANT",
+"skills": [
+"Compensation"
+]
+},
+{
+"text": "Developed a content strategy for VMware's IaaS case studies by eliciting buying criteria, and by bench-marking 150 IaaS case studies published by competitors such as AWS, Microsoft Azure, Rackspace, and Google",
+"category": "CONSULTANT",
+"skills": [
+"AWS",
+"Azure",
+"Content strategy",
+"Microsoft azure",
+"Vmware"
+]
+},
+{
+"text": "Conducted market research and competitive analysis to identify opportunity worth $1.6B in network security space",
+"category": "CONSULTANT",
+"skills": [
+"Competitive analysis",
+"Market research",
+"Network security",
+"Networking",
+"Research",
+"Security"
+]
+},
+{
+"text": "Led an agile product team of 8 consultants to develop and implement 5 core Web Services of customer loyalty software to help the client capture $600M in annual revenue",
+"category": "CONSULTANT",
+"skills": [
+"Agile",
+"Consulting",
+"Web services"
+]
+},
+{
+"text": "Developed a software to filter out redundant information from enterprise databases, eliminated manual processes and saved $550K per annum for the client",
+"category": "CONSULTANT",
+"skills": [
+"Databases"
+]
+},
+{
+"text": "Increased sales lead generation by 30% and grew cross sales opportunities by 100%",
+"category": "CONSULTANT",
+"skills": [
+"Lead generation"
+]
+},
+{
+"text": "Built configured and was Administrator for Exchange 2010 on Windows 2008r2 server",
+"category": "CONSULTANT",
+"skills": [
+"Windows"
+]
+},
+{
+"text": "Verified I-9 documentation at time of hire on receipt from Adviser and maintain accurate records and conducted quarter I-9 reports and annual audits",
+"category": "CONSULTANT",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Designed and implemented SOPs for on-boarding security process for 150 new hire contractors",
+"category": "CONSULTANT",
+"skills": [
+"Security"
+]
+},
+{
+"text": "Planned and executed annual GI Technology Summit's programming, budgeting, agenda, faculty invitations, and logistics such as travel, accommodations, and honorarium for faculty; led to generation of $350K in revenue",
+"category": "CONSULTANT",
+"skills": [
+"Logistics",
+"Programming"
+]
+},
+{
+"text": "Managed accounts receivable for 1,200 tax clients and collected over $50K in overdue payments",
+"category": "CONSULTANT",
+"skills": [
+"Accounts receivable"
+]
+},
+{
+"text": "Trained 300+ employees on the system in-person and via level 3, while creating forms and workflow components within the same system",
+"category": "CONSULTANT",
+"skills": [
+"Workflow"
+]
+},
+{
+"text": "Prepared and presented accounting schemata compliant with Financial Accounting Standard Board (FASB) and International Financial Reporting Standards (IFRS), including Hedge Accounting (FAS 133 &157, and AIS 39 & FRS 9)",
+"category": "CONSULTANT",
+"skills": [
+"Financial reporting",
+"IFRS"
+]
+},
+{
+"text": "Applied high level cost analysis to company, deploying new procurement processes to secure 11% COGS year over year reduction from 2008 to 2009",
+"category": "CONSULTANT",
+"skills": [
+"Cost analysis",
+"Procurement"
+]
+},
+{
+"text": "Established new US lead-gen team for US including CRM, market data, reporting and talent for 25% of revenue pipeline",
+"category": "CONSULTANT",
+"skills": [
+"CRM",
+"Market data"
+]
+},
+{
+"text": "Initiated a business review and strategic plan for the largest retail customer (3,400 locations) for market tests, licensing evaluation and new product expansion worth $5M in sales for 2010",
+"category": "CONSULTANT",
+"skills": [
+"Evaluation",
+"Licensing"
+]
+},
+{
+"text": "Created new Hickory Hardware brand customer programs including innovative merchandising, lifestyle graphics and messaging, website consumer tools, and packaging upgrades for Menards, Home Depot, Lowe's, CH Briggs: >$50M",
+"category": "CONSULTANT",
+"skills": [
+"Messaging"
+]
+},
+{
+"text": "Established new corporate New Product Development process and tracking; reduced NPD schedules by 30%",
+"category": "CONSULTANT",
+"skills": [
+"Product development"
+]
+},
+{
+"text": "Generated $400K in closed contracts in first six months and a $1.2M pipeline targeting pharma, research, and physicians",
+"category": "CONSULTANT",
+"skills": [
+"Research"
+]
+},
+{
+"text": "Created three new licensing programs, worked with licensors, creative, and operations resources to develop positioning and product design; launched to field with sell materials, displays, and trade advertising",
+"category": "CONSULTANT",
+"skills": [
+"Creative",
+"Licensing",
+"Product design"
+]
+},
+{
+"text": "Conducted quantitative research to evaluate 200 seasonal designs, select sku's, and create positioning and market materials",
+"category": "CONSULTANT",
+"skills": [
+"Quantitative research",
+"Research"
+]
+},
+{
+"text": "Generated new distribution in five top retailers: $2M incremental sales via national communications campaign to build sales",
+"category": "CONSULTANT",
+"skills": [
+"Communication"
+]
+},
+{
+"text": "Initiated and delivered $150K 3-phase direct mail campaign target to segmented art consumers involving national tie-in partners, product sampling, incentives, and communication reaching 80% of the national market",
+"category": "CONSULTANT",
+"skills": [
+"Communication",
+"Sampling"
+]
+},
+{
+"text": "Migrated over 100 TB of Data to IBM Netezza platform from multiple DB2/SQL and Oracle warehouses",
+"category": "AUTOMOBILE",
+"skills": [
+"Oracle",
+"SQL"
+]
+},
+{
+"text": "Launched business development program that generated $14 million in sales in three months",
+"category": "AUTOMOBILE",
+"skills": [
+"Business development"
+]
+},
+{
+"text": "Managed and performed 25 Hour, 50 Hour, 100 Hour and Annual maintenance inspections, engine repair and general maintenance",
+"category": "AUTOMOBILE",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Designed and delivered, with a team of four consultants, an initiative to provide Appreciative Inquiry as an innovative method to improve all aspects of service delivery to county residents",
+"category": "AUTOMOBILE",
+"skills": [
+"Consulting",
+"Service delivery"
+]
+},
+{
+"text": "Developed a detailed model of improved layout to accommodate more operations using AutoCAD to improve the space utilization by 300%",
+"category": "AUTOMOBILE",
+"skills": [
+"AutoCAD"
+]
+},
+{
+"text": "Provided user training on software applications Microsoft Office suites 95-2000, and Lotus Suites97",
+"category": "AUTOMOBILE",
+"skills": [
+"Microsoft office suite",
+"User training"
+]
+},
+{
+"text": "Facilitated monthly financial reporting and prepared monthly GAAP financial statements for two physician enterprises",
+"category": "FINANCE",
+"skills": [
+"Financial reporting",
+"Financial statements",
+"GAAP"
+]
+},
+{
+"text": "Provided financial reporting and analysis to Sales and Marketing, covering 282 agents at 5,744 locations",
+"category": "FINANCE",
+"skills": [
+"Agents",
+"Financial reporting"
+]
+},
+{
+"text": "Implemented process improvements for EBS (Earnings by Source) and Statutory reporting reducing closing time by two days",
+"category": "FINANCE",
+"skills": [
+"Process improvement"
+]
+},
+{
+"text": "Supervised a staff of six (A/P, A/R, Billing, Payroll, Collections and Human Resources)",
+"category": "FINANCE",
+"skills": [
+"Billing",
+"Collections",
+"R"
+]
+},
+{
+"text": "Managed accounting operations for a $700M IT Services Division, including monthly close, revenue recognition, billing and BS reconciliation",
+"category": "FINANCE",
+"skills": [
+"Billing",
+"Reconciliation",
+"Revenue recognition"
+]
+},
+{
+"text": "Managed all aspects of accounting operations and financial reporting for a $45 million hardwood flooring wholesale distribution company with locations in the U.S., Malaysia and Europe,",
+"category": "FINANCE",
+"skills": [
+"Financial reporting"
+]
+},
+{
+"text": "Automated the foreign consolidation process reducing the monthly close from 15 days to 9",
+"category": "FINANCE",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Improved cash flow decreasing DSO from 96 days to 42 days by securing Letters of Credit for all import customer sales and implementing an EDI billing system with \"Big Box\" accounts",
+"category": "FINANCE",
+"skills": [
+"Billing",
+"EDI"
+]
+},
+{
+"text": "Selected to serve on the international integration team, travelling to Switzerland in support of acquisition integration of sister company, tasked with FAS 52 analysis, foreign consolidation process and tax reporting requirements",
+"category": "FINANCE",
+"skills": [
+"Integrations",
+"Tax reporting"
+]
+},
+{
+"text": "Audit adjustments reduced from historic trend of 100 adjustments to 3 in audit most recently completed FY'16",
+"category": "FINANCE",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Led and directed 14 member team including all accounting functions, state and federal tax returns, sales tax for 49 states, monthly financial statements for venture capitalist",
+"category": "FINANCE",
+"skills": [
+"Financial statements"
+]
+},
+{
+"text": "Streamlined capital planning process and implemented CFO reports to account for $45M in capital expenditures",
+"category": "FINANCE",
+"skills": [
+"Capital planning"
+]
+},
+{
+"text": "Created materials to enhance Cisco\\'s penetration of the public sector market, including print collateral, CDs, Web sites, seminars, trade shows, and events with an annual budget of $1M",
+"category": "FINANCE",
+"skills": [
+"Cisco"
+]
+},
+{
+"text": "Managed team of eight to conduct sales and market research for solar products in urban and rural areas",
+"category": "FINANCE",
+"skills": [
+"Market research",
+"Research"
+]
+},
+{
+"text": "Demonstrated strong project management skills through competent management of 26 sales centers' accounts in the Florida Division",
+"category": "FINANCE",
+"skills": [
+"Project management"
+]
+},
+{
+"text": "Performed monthly P&L trend analysis for a $1.5 Billion region, ensuring the accuracy of the financial statements and communicated key drivers of variances to budget to the Regional Finance Director",
+"category": "FINANCE",
+"skills": [
+"Financial statements",
+"Trend analysis"
+]
+},
+{
+"text": "Served on Finance Recruiting teams to identify talent at the 2004 and 2005 National Black MBA Conferences",
+"category": "FINANCE",
+"skills": [
+"Recruiting"
+]
+},
+{
+"text": "Supervised audit teams during 3-week fieldwork engagements, and prepared written reports of audit findings and recommendations for senior management",
+"category": "FINANCE",
+"skills": [
+"Audit",
+"Fieldwork"
+]
+},
+{
+"text": "Managed $87.6M Trade Spend & Cooperative Trade Marketing annual budget for Drug/Value supply chain customers",
+"category": "FINANCE",
+"skills": [
+"Supply chain"
+]
+},
+{
+"text": "Reconciled invoices and post audits to 1010 Scan Data by package level reducing trade spend checkbook variances to scanned units by 10% in 18 month period",
+"category": "FINANCE",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Provided accounts receivables analysis and requested credit status changes on Subway West business unit key accounts ($3M)",
+"category": "FINANCE",
+"skills": [
+"Accounts receivable"
+]
+},
+{
+"text": "Performed A/R account reconciliations, improving the month end receivables ratio 83% within 10 month period by increasing reoccurring ACH payments by 47%",
+"category": "FINANCE",
+"skills": [
+"ACH",
+"Account reconciliation",
+"R"
+]
+},
+{
+"text": "Resolved $8 million of accounts receivable issues related to sales of B2 Bomber material to Northrop Corporation",
+"category": "FINANCE",
+"skills": [
+"Accounts receivable"
+]
+},
+{
+"text": "Administered and managed the National Sales compensation plans in a timely and efficient manner in order to accurately pay commissions totaling $4M annually",
+"category": "FINANCE",
+"skills": [
+"Compensation"
+]
+},
+{
+"text": "Implemented process improvements including streamlining operations which positively impacted the bottom line by $1M",
+"category": "FINANCE",
+"skills": [
+"Process improvement"
+]
+},
+{
+"text": "Monitored new trends and technologies as they applied to audit areas for 23 funds",
+"category": "FINANCE",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Managed accounting operations for a total of 28 funds, accounting close, account reporting and reconciliations",
+"category": "FINANCE",
+"skills": [
+"Reconciliation"
+]
+},
+{
+"text": "Performed debit, credit and total of 196 accounts on computer spreadsheets/databases, using specialized\naccounting software",
+"category": "FINANCE",
+"skills": [
+"Databases",
+"Spreadsheet"
+]
+},
+{
+"text": "Maintained accounts receivable for all 23 funds with documentation electronically and on paper",
+"category": "FINANCE",
+"skills": [
+"Accounts receivable"
+]
+},
+{
+"text": "Managed accounts payables, accounts receivables, journal entries, 1099 forms, and tax preparation",
+"category": "FINANCE",
+"skills": [
+"Accounts payable",
+"Accounts receivable",
+"Journal entries"
+]
+},
+{
+"text": "Documented and tracked all forecast changes between brands and programs in the Marketing Funds system and Access database; quarterly reconciling budget dollars within the two systems",
+"category": "FINANCE",
+"skills": [
+"Databases"
+]
+},
+{
+"text": "Audited payment requests in excess of 75k for correct general ledger coding and adherence to GAAP guidelines",
+"category": "FINANCE",
+"skills": [
+"GAAP",
+"General ledger"
+]
+},
+{
+"text": "Planned and executed a class of four New Hires Training them in the art of Sales and Finance and later Training and mentoring another while maintaining my average Sales and finance records",
+"category": "FINANCE",
+"skills": [
+"Mentorship"
+]
+},
+{
+"text": "Prepared purchase orders and expense reports.Managed accounts payable for an organization of 30",
+"category": "FINANCE",
+"skills": [
+"Accounts payable"
+]
+},
+{
+"text": "Partnered with Operations Leadership to reduce operating expense by $40M in 2014",
+"category": "FINANCE",
+"skills": [
+"Leadership"
+]
+},
+{
+"text": "Designed and implemented standardized, automated reporting capabilities resulting in savings of $70,000 annually",
+"category": "FINANCE",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Developed partnerships with other departments, including Finance, Training, Sales, and Account and Product Management to improve forecast accuracy to 97%",
+"category": "FINANCE",
+"skills": [
+"Product management"
+]
+},
+{
+"text": "Tracked seating and real estate across 18 sites and projected future seating needs based on anticipated growth",
+"category": "FINANCE",
+"skills": [
+"Real estate"
+]
+},
+{
+"text": "Negotiated and closed contracts with Fortune 500 companies, including Sprint Wireless, T-mobile and AT&T",
+"category": "FINANCE",
+"skills": [
+"Wireless"
+]
+},
+{
+"text": "Managed an Employee Relations process improvement project where I interviewed, created process workflow documents, and identified over 80 process improvement opportunities that were built into their 2008 business plan",
+"category": "FINANCE",
+"skills": [
+"Employee relations",
+"Process improvement",
+"Workflow"
+]
+},
+{
+"text": "Provided financial analysis of investments of $72M including the reconciliation of trust operating system to investment managers, valuation of common investment funds, and reconciliation of customer accounts",
+"category": "FINANCE",
+"skills": [
+"Financial analysis",
+"Operating Systems",
+"Reconciliation",
+"Valuation"
+]
+},
+{
+"text": "Awarded 5-Star Customer Service Award in 2007-recognized outstanding customer service that \"goes above and beyond normal duties\", acknowledged consistent dedication in support of clients and colleagues",
+"category": "FINANCE",
+"skills": [
+"Consistent"
+]
+},
+{
+"text": "Established a business strategy for the ramp up period to optimize revenue to 90% of initial projections",
+"category": "FINANCE",
+"skills": [
+"Business strategy"
+]
+},
+{
+"text": "Performed research and analysis on various industries and markets and compiled data into publication format for delivery to over 40,000 firm clients, including C-level executives, financial professionals and industry analysts",
+"category": "FINANCE",
+"skills": [
+"C",
+"Research"
+]
+},
+{
+"text": "Led multi-functional technology teams and key contributor and mentor for a PMO office with up to 80 resources; managed development of innovative software systems and applications",
+"category": "FINANCE",
+"skills": [
+"Mentorship",
+"PMO"
+]
+},
+{
+"text": "Directed all services, resources, and project plans for major scalable enterprise solutions supporting $1.2-billion with unique ability to drive transformational change in both business and technology leadership roles",
+"category": "FINANCE",
+"skills": [
+"Leadership"
+]
+},
+{
+"text": "Provided business analysis for projects of up to $150-million that included requirements, success criteria, milestones, Key Performance indicators (KPIs), and Work Breakdown Structures",
+"category": "FINANCE",
+"skills": [
+"Business analysis"
+]
+},
+{
+"text": "Managed PMO staff in a matrix reporting structure consisting of 44 Global Project Managers and a department budget of $15-million",
+"category": "FINANCE",
+"skills": [
+"PMO"
+]
+},
+{
+"text": "Directed programs with up to 70 infrastructure and application projects--implemented vendor and financial strategies that improved project planning and reduced costs by 60% in only five months",
+"category": "FINANCE",
+"skills": [
+"Project planning"
+]
+},
+{
+"text": "Managed a team of\nup to 3 individuals responsible for tracking and analyzing cost center spending\nin the areas of purchasing/procurement, warehouse, logistics, marketing and\nadministrative expense",
+"category": "FINANCE",
+"skills": [
+"Logistics",
+"Procurement"
+]
+},
+{
+"text": "Reported Sector Productivity and Material Inflation for $2 Billion Costs including Pipeline Productivity Charts, Commodity Spend,\nProductivity and Inflation Reports, Waterfalls and Restructure Savings",
+"category": "FINANCE",
+"skills": [
+"Waterfall"
+]
+},
+{
+"text": "Developed\nleadership skills as a sales manager and agent for a fortune 500 Insurance\nCompany",
+"category": "FINANCE",
+"skills": [
+"Leadership"
+]
+},
+{
+"text": "Trained new\nagents and ran a successful sales team of 2-3 Sales Associates",
+"category": "FINANCE",
+"skills": [
+"Agents"
+]
+},
+{
+"text": "Created the business case and system design; currently the Project Manager for a worldwide single instance SAP ERP Implementation project; 13 largest revenue producing countries over 3 years",
+"category": "FINANCE",
+"skills": [
+"Business case",
+"SAP",
+"Sap erp",
+"System design"
+]
+},
+{
+"text": "Created single instance for USA and Canada logistics and supply chain processes in conjunction with SAP ERP Project resulting in cost savings of over $500K per year",
+"category": "FINANCE",
+"skills": [
+"Logistics",
+"SAP",
+"Sap erp",
+"Supply chain"
+]
+},
+{
+"text": "Built the Business Case and successfully managed the implementation of a new Business Intelligence Platform (Business Objects) for Sales and Marketing Analytics and KPI Reporting for 6 US Label Groups",
+"category": "FINANCE",
+"skills": [
+"Analytics",
+"Business case",
+"Business intelligence",
+"KPI reporting",
+"Marketing analytics"
+]
+},
+{
+"text": "Served as Corporate Controller for an international consulting company for 6 years",
+"category": "FINANCE",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Analyzed and introduced a financial profitability model that realized a 15% revenue growth from capitalizing on the spill over effect of competitor's promotion",
+"category": "FINANCE",
+"skills": [
+"Revenue growth"
+]
+},
+{
+"text": "Managed the tax structure, tax compliance filings, monitoring of tax exempt status and compliance with IRC 501r requirements for hospitals",
+"category": "FINANCE",
+"skills": [
+"Tax compliance"
+]
+},
+{
+"text": "Led bond ratings presentations for 5 successful continuous upgrades over the 5 years",
+"category": "FINANCE",
+"skills": [
+"Presentations"
+]
+},
+{
+"text": "Directed ongoing risk mitigation efforts of the defined-benefit pension plan obligation, including plan design changes leading the freeze of al participants and additional funding, including a $50 million funding in September 2016",
+"category": "FINANCE",
+"skills": [
+"Risk mitigation"
+]
+},
+{
+"text": "Reduced physician professional fee charge entry to billing days from 11 to 5 business days",
+"category": "FINANCE",
+"skills": [
+"Billing"
+]
+},
+{
+"text": "Maintained accuracy and integrity of the Alliance for Decision Support System, a fully-integrated cost accounting and managed care contract modeling system for 6 hospitals",
+"category": "FINANCE",
+"skills": [
+"Cost accounting"
+]
+},
+{
+"text": "Created spreadsheets to track reservation schedules for two vacation rental properties, including online payments, contracts, client communication, keys, and cleaning schedule - for owners' rental property",
+"category": "FINANCE",
+"skills": [
+"Client communication",
+"Communication",
+"Spreadsheet"
+]
+},
+{
+"text": "Managed $400K-5OOK budget, payroll and taxes, W-2s/1099s, AP and AR, billing procedures, business correspondence, year-end income tax preparation, and project analyses",
+"category": "FINANCE",
+"skills": [
+"Billing"
+]
+},
+{
+"text": "Led the Annual Global Field Quota plan setting process ($6B) including product hierarchy update, definition and communication of content requirements",
+"category": "FINANCE",
+"skills": [
+"Communication"
+]
+},
+{
+"text": "Created and established a standard weekly Headcount dashboard for Customer Operations (8000+ employees) that streamlined the reporting process, drove timely hiring decisions, cost efficiencies and alignment with Corp FP&A needs",
+"category": "FINANCE",
+"skills": [
+"Dashboard"
+]
+},
+{
+"text": "Implemented quality management systems and issued DIN ISO certification to eight mid-sized manufacturing companies",
+"category": "FINANCE",
+"skills": [
+"Quality management"
+]
+},
+{
+"text": "Improved finance closing process and shorted closing duration by 1-2 days and closed 7 gaps and added 5 control procedures to ensure monthly financial reporting accuracy",
+"category": "FINANCE",
+"skills": [
+"Financial reporting"
+]
+},
+{
+"text": "Coordinated the completion of a federal physical inspection which obtained a 99 out of a possible 100 points",
+"category": "FINANCE",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Led the 2016 strategic planning process (Oct 2015) resulting in a detailed 2016 delivery plan for all departments with a 3yr outlook",
+"category": "FINANCE",
+"skills": [
+"Outlook",
+"Strategic planning"
+]
+},
+{
+"text": "Managed 8 annual global financial audits and reviews, and complex tax preparation in multiple jurisdictions",
+"category": "FINANCE",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Compiled all supporting documentation in preparation for IRS audit and 990 Tax Filing",
+"category": "FINANCE",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Coordinated and managed vendor meetings and internal quality improvement teams (ISO 9000 Purchasing Leader)",
+"category": "FINANCE",
+"skills": [
+"Quality improvement"
+]
+},
+{
+"text": "Applied six sigma tools DMAIC to the transaction process in an organization Reviewed and applied 5S, cause and effect diagram, histogram, Pareto Chart, Value Stream Mapping etc",
+"category": "ENGINEERING",
+"skills": [
+"DMAIC",
+"Six sigma",
+"Value stream mapping"
+]
+},
+{
+"text": "Spearheaded cost estimations and closure of non-conformance reports using quality tools (Pareto charts, Fishbone analysis, 8D, 5Why, FMEA)",
+"category": "ENGINEERING",
+"skills": [
+"Cost estimation",
+"FMEA",
+"Quality tools"
+]
+},
+{
+"text": "Prepared CAD drawings, photo realistic 3D model and technical specifications for the Graphics Designer",
+"category": "ENGINEERING",
+"skills": [
+"CAD"
+]
+},
+{
+"text": "Provided leadership, instruction, training, supervision, and mentoring to a team of 4 to 30 members",
+"category": "ENGINEERING",
+"skills": [
+"Leadership",
+"Mentorship",
+"Supervision"
+]
+},
+{
+"text": "Built accounting system using Quickbooks Pro for small engineering spin-off from the ground up, passing two DCAA financial system audits",
+"category": "ENGINEERING",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Represented company on a multi-company technical team working on a two year Defense Advanced Research Projects Agency (DARPA) competitive contract",
+"category": "ENGINEERING",
+"skills": [
+"Research"
+]
+},
+{
+"text": "Contributed to various engineering projects including acoustic sensors, acoustic noise cancellation, vibration control, modeling and simulation of pneumatic systems, 6-degree of freedom (DOF) missile simulations, missile control systems, and medical sensors",
+"category": "ENGINEERING",
+"skills": [
+"Control Systems",
+"Pneumatic systems",
+"Sensors",
+"Simulation"
+]
+},
+{
+"text": "Built a Simulink model of vehicle cooling system consisting of four sub models namely, engine operation, air flowrate, coolant flowrate and heat transfer",
+"category": "ENGINEERING",
+"skills": [
+"Heat transfer"
+]
+},
+{
+"text": "Developed and worked with development team to implement quality process and procedures for the company to improve code quality and stability, as results reduce internal and customer reported defects by over 50%",
+"category": "ENGINEERING",
+"skills": [
+"Code quality"
+]
+},
+{
+"text": "Defined and coordinated sector-wide migration efforts for SharePoint 2007 to SharePoint 2010",
+"category": "ENGINEERING",
+"skills": [
+"SharePoint"
+]
+},
+{
+"text": "Directed sector wide implementations of knowledge transfer/sharing projects in SharePoint 2010 to include the Reuse Library, Lessons Learned, and Idea Exchange",
+"category": "ENGINEERING",
+"skills": [
+"SharePoint"
+]
+},
+{
+"text": "Provided project management through the installation, training and startup followed by supervision of the operation for a two year period during difficult redesign efforts and until start up issues were resolved",
+"category": "ENGINEERING",
+"skills": [
+"Project management",
+"Supervision"
+]
+},
+{
+"text": "Prepared roadway design for I-495 Express Lanes from Route 7 to Jones Branch Connector",
+"category": "ENGINEERING",
+"skills": [
+"Lan"
+]
+},
+{
+"text": "Led the mechanical team in designing a Gimbal gyroscopic testbed for a Reaction Wheel System in SolidWorks that was displayed to future students in the form of a 3D printed model",
+"category": "ENGINEERING",
+"skills": [
+"SolidWorks"
+]
+},
+{
+"text": "Managed the planning and execution of building expansion and automated wash system implementation ($1.5m)",
+"category": "ENGINEERING",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Designed and managed implementation of robotic welding work-cells, which improved quality with a 70% reduction in rework and improved human resource effectiveness to meet business needs",
+"category": "ENGINEERING",
+"skills": [
+"Welding"
+]
+},
+{
+"text": "Improved tooling and fixturing that led to a 90% reduction in rework efforts due to uneven scissor stacks that \"lean\" when elevated at maximum height",
+"category": "ENGINEERING",
+"skills": [
+"Lean"
+]
+},
+{
+"text": "Administered strategic planning and management of department P&L, OPEX $5m and CAPEX $2m",
+"category": "ENGINEERING",
+"skills": [
+"Strategic planning"
+]
+},
+{
+"text": "Reported to , 6 direct reports, programmed and maintained all ERP system controls",
+"category": "ENGINEERING",
+"skills": [
+"ERP"
+]
+},
+{
+"text": "Architected and developed new UMID based solution (gen 2) for new workflow needs and scalability",
+"category": "ENGINEERING",
+"skills": [
+"Workflow"
+]
+},
+{
+"text": "Led SOA initiative from concept to completion, 2 web services, 10 JSON services, and decoupled UI layers",
+"category": "ENGINEERING",
+"skills": [
+"JSON",
+"Web services"
+]
+},
+{
+"text": "Increased OEE performance from 13th rank to 4th in company by developing crewing models and using best practices with computer management maintenance system",
+"category": "ENGINEERING",
+"skills": [
+"Best practices"
+]
+},
+{
+"text": "Executed $1.2Million of productivity projects through automation, efficiency improvements & headcount reductions",
+"category": "ENGINEERING",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Defined and managed a cross-organizational effort to assess and design a more robust integration architecture for over 60 boundary systems",
+"category": "ENGINEERING",
+"skills": [
+"Integration architecture",
+"Integrations"
+]
+},
+{
+"text": "Provided consulting services to several Fortune 500 organizations to solve complex challenges, including enterprise systems implementations, process improvements, application development, and release management all within complex, global environments",
+"category": "ENGINEERING",
+"skills": [
+"Application development",
+"Consulting",
+"Process improvement",
+"Release management"
+]
+},
+{
+"text": "Defined QA strategy and managed execution by 25 leads across multiple functional areas - Quoting, Ordering, Registering, Renewing, and Service Contract Management",
+"category": "ENGINEERING",
+"skills": [
+"Contract management"
+]
+},
+{
+"text": "Managed the stabilization phase of an ERP implementation for Contracts Processing, Billing, and Member Services for over 300 fitness centers",
+"category": "ENGINEERING",
+"skills": [
+"Billing",
+"ERP"
+]
+},
+{
+"text": "Provided consulting services to several Fortune 500 organizations to solve complex business challenges, including enterprise systems implementations, process improvements, application development, and release management all within complex, global environments",
+"category": "ENGINEERING",
+"skills": [
+"Application development",
+"Consulting",
+"Process improvement",
+"Release management"
+]
+},
+{
+"text": "Delivered automation tools using HP Quick Test Professional and VB script to achieve 95 percent test coverage and",
+"category": "ENGINEERING",
+"skills": [
+"Automation",
+"Automation tools"
+]
+},
+{
+"text": "Reduced the usage of powder by 30% and LASER power by 20%\nBanking Database Management System",
+"category": "ENGINEERING",
+"skills": [
+"Database management",
+"Databases"
+]
+},
+{
+"text": "Led electrical engineering for the design, development, manufacturing and delivery of ten military flight simulators for the US Air Force and two flight simulators for Singapore",
+"category": "ENGINEERING",
+"skills": [
+"Electrical engineering"
+]
+},
+{
+"text": "Completed the wiring for Ethernet networks including punch-down blocks/patch panels/CAT 5 & 6",
+"category": "ENGINEERING",
+"skills": [
+"Ethernet",
+"Networking"
+]
+},
+{
+"text": "Managed a number of teams with team size of up to 26 engineers at a time in Windows Platforms and System Center, including Setup, Cluster, Performance, SCOM, and Virtualization",
+"category": "ENGINEERING",
+"skills": [
+"Virtualization",
+"Windows"
+]
+},
+{
+"text": "Trained electricians and instrument technicians in advanced VFD troubleshooting and configuration, PLC programming, process control and applicable regulations including NFPA 70E and NEC codes",
+"category": "ENGINEERING",
+"skills": [
+"NEC",
+"PLC programming",
+"PLCs",
+"Process control",
+"Programming",
+"Troubleshoot"
+]
+},
+{
+"text": "Supported A wide variety of platforms including Windows, OS X, Linux (Ubuntu 14.04 LTS), ChromeOS",
+"category": "ENGINEERING",
+"skills": [
+"Linux",
+"Windows"
+]
+},
+{
+"text": "Provided Remote call center support for 600 New York Life Insurance agents",
+"category": "ENGINEERING",
+"skills": [
+"Agents",
+"Life insurance"
+]
+},
+{
+"text": "Building on learning the basics for general computer and networking troubleshooting I learned the concepts of security with the CompTIA Security+(SY0-301) course",
+"category": "ENGINEERING",
+"skills": [
+"Networking",
+"Security",
+"Troubleshoot"
+]
+},
+{
+"text": "Managed an 18 month Just In Time implementation project with assistance from a team from Arthur Anderson Consultants",
+"category": "ENGINEERING",
+"skills": [
+"Consulting"
+]
+},
+{
+"text": "Reviewed Consultant invoices and code to the correct project numbers and general ledger accounts Prepared monthly cash flow projection Prepared Standard Forms 295 & 294 reports semiannually for the Government",
+"category": "ENGINEERING",
+"skills": [
+"Consulting",
+"General ledger"
+]
+},
+{
+"text": "Managed repair service and preventive maintenance of over $8 million in different modalities of medical imaging and biomedical equipment at two hospitals in southern West Virginia and eastern Kentucky",
+"category": "ENGINEERING",
+"skills": [
+"Medical imaging",
+"Preventive maintenance"
+]
+},
+{
+"text": "Installed and performed repair service and preventive maintenance on over $10 million of CT, MRI and Nuclear Medicine systems in inventory",
+"category": "ENGINEERING",
+"skills": [
+"Preventive maintenance"
+]
+},
+{
+"text": "Provided repair service, preventive maintenance and electrical safety for over 250 different modalities of medical equipment, physiological monitoring systems and medical treatment devices",
+"category": "ENGINEERING",
+"skills": [
+"Electrical safety",
+"Preventive maintenance"
+]
+},
+{
+"text": "Initiated and established a computerized paperless system to perform electrical safety management, repair, performance, and reports for over 7,000 medical devices",
+"category": "ENGINEERING",
+"skills": [
+"Medical devices",
+"Safety management"
+]
+},
+{
+"text": "Built 4 new products from scratch including a 16-camera computer-controlled array and car detecting computer vision",
+"category": "ENGINEERING",
+"skills": [
+"Computer vision"
+]
+},
+{
+"text": "Developed event ticketing & box office system in three months which increased online sales by 45% and total sales by 65%",
+"category": "ENGINEERING",
+"skills": [
+"Ticketing"
+]
+},
+{
+"text": "Built 14 mobile applications, starting on iOS migrated to Nook and Android, all in 9 months from founding",
+"category": "ENGINEERING",
+"skills": [
+"Android",
+"IOS"
+]
+},
+{
+"text": "Managed Maximo workflows, assisted in identification and resolving Maximo 7.6 related issues",
+"category": "ENGINEERING",
+"skills": [
+"Workflow"
+]
+},
+{
+"text": "Performed static analysis with stainless steel 304 to evaluate the maximum load an assembly can lift before yielding",
+"category": "ENGINEERING",
+"skills": [
+"Static analysis"
+]
+},
+{
+"text": "Conducted Failure Mode Effect Analysis (FMEA) to analyze potential causes of failures to deliver clean oil upon demand Abstracted and designed Near Dry Machine with two inlet nozzles",
+"category": "ENGINEERING",
+"skills": [
+"FMEA"
+]
+},
+{
+"text": "Supported the 77Looks application from pre-launch to current in marketing, content management, quality testing areas",
+"category": "ENGINEERING",
+"skills": [
+"Content management"
+]
+},
+{
+"text": "Defined the scope of key performance indicator (KPI) reports and analytical tools needed which helped decrease operational errors by more than 80%",
+"category": "ENGINEERING",
+"skills": [
+"Analytical"
+]
+},
+{
+"text": "Expanded company organically from 22 to 110 employees, coordinated effectively with Sales, Product Development, and Marketing teams to produce globally competitive products",
+"category": "ENGINEERING",
+"skills": [
+"Product development"
+]
+},
+{
+"text": "Developed\narchitecture for training courseware for the LCS ships inclusive of 300M of\nsoftware development",
+"category": "ENGINEERING",
+"skills": [
+"Software development"
+]
+},
+{
+"text": "Led\nthe integration and configuration of sample product demonstrating level 3 IMI\ntraining in a 3D environment",
+"category": "ENGINEERING",
+"skills": [
+"Integrations"
+]
+},
+{
+"text": "Developed\nSystem Design and System Requirements for M134a including 3 large projection\nscreens, simulated weapon and computing hardware",
+"category": "ENGINEERING",
+"skills": [
+"System design"
+]
+},
+{
+"text": "Developed\na physics system for damage assessment on a fighter aircraft (MIG-29A)\nfor fragmentation and blast damage from an air-to-air missile (AIM-120)",
+"category": "ENGINEERING",
+"skills": [
+"Physics"
+]
+},
+{
+"text": "Developed\na six degree of freedom physics model for a C-17 aircraft",
+"category": "ENGINEERING",
+"skills": [
+"C",
+"Physics"
+]
+},
+{
+"text": "Designed diesel fuel tanks for 400 and 750 kW generators on Auto-Cad using Ul-142 standards",
+"category": "ENGINEERING",
+"skills": [
+"Generators"
+]
+},
+{
+"text": "Implemented new Data Acquisition system including installing and programming 32 new Honeywell chart recorders",
+"category": "ENGINEERING",
+"skills": [
+"Data acquisition",
+"Programming"
+]
+},
+{
+"text": "Installed 300kw and 250 kW Northern Light generators, Detroit propulsion engines and all domestic and auxiliary systems",
+"category": "ENGINEERING",
+"skills": [
+"Generators"
+]
+},
+{
+"text": "Trained and guided technicians in lean and continuous process improvement methodologies including Kaizen, 5S, standardized work, line balancing and value stream mapping in woodwork operations",
+"category": "ENGINEERING",
+"skills": [
+"Kaizen",
+"Lean",
+"Process improvement",
+"Value stream mapping"
+]
+},
+{
+"text": "Reduced quality issues by 25% during FY05 for critical machine components by developing root cause analysis and implementing corrective/preventive actions (CAPA)",
+"category": "ENGINEERING",
+"skills": [
+"CAPA",
+"Root cause analysis"
+]
+},
+{
+"text": "Conducted and documented process, environmental and quality control system audits and creation of audit finding reports using written procedures, ISO 90001 and ISO 14001 as audit standards",
+"category": "ENGINEERING",
+"skills": [
+"Audit",
+"Control Systems",
+"Quality control"
+]
+},
+{
+"text": "Led the implementation of multiple automation projects, each of which have improved quality, increased capacity, and reduced cycle time with paybacks realized between 1 and 3 years",
+"category": "ENGINEERING",
+"skills": [
+"Automation"
+]
+},
+{
+"text": "Managed departmental budget, automation budget as well as capital projects to achieve savings of at least $100k without sacrificing service levels",
+"category": "ENGINEERING",
+"skills": [
+"Automation",
+"Capital projects"
+]
+},
+{
+"text": "Developed customers feedback system using VBA to optimize working procedures, and improved working efficiency for Low Interest Rate Bond Team by 20%",
+"category": "BANKING",
+"skills": [
+"VBA"
+]
+},
+{
+"text": "Created image classification solutions by differentiating background and size of target objects, and improved image processing speed by 30% as well as cut down the research cost",
+"category": "BANKING",
+"skills": [
+"Image processing",
+"Research"
+]
+},
+{
+"text": "Managed a team of ten Senior Loan Consultants forging new client relationships and servicing existing ones while maintaining large client base",
+"category": "BANKING",
+"skills": [
+"Client relationship",
+"Consulting"
+]
+},
+{
+"text": "Executed measurable social media outreach and networking events that exceeded 20% of sales targets",
+"category": "BANKING",
+"skills": [
+"Networking",
+"Social media"
+]
+},
+{
+"text": "Facilitated and designed scalable programs to train 600 employees annually on sales, conflict management, customer service, crisis response, business development, and cultural competency",
+"category": "BANKING",
+"skills": [
+"Business development"
+]
+},
+{
+"text": "Managed four high-rise properties and residential teams overseeing 1,500 occupants including supervision of emergency response staff, budget reconciliations, project management, and payroll",
+"category": "BANKING",
+"skills": [
+"Project management",
+"Reconciliation",
+"Supervision"
+]
+},
+{
+"text": "Trained and instructed 150 employees on sales, customer service, project management, conflict management, human resource services, intercultural competency, and security procedures",
+"category": "BANKING",
+"skills": [
+"Project management",
+"Security"
+]
+},
+{
+"text": "Executed strategic recruitment campaigns and facilitated the interview selection process of 40 employees",
+"category": "BANKING",
+"skills": [
+"Recruitment"
+]
+},
+{
+"text": "Created $3.4 million Real Estate Development proposal for a multi-family residential community in San Antonio",
+"category": "BANKING",
+"skills": [
+"Real estate"
+]
+},
+{
+"text": "Completed 3 subsequent model iterations and built sensitivities; coded Excel macros to improve client experience",
+"category": "BANKING",
+"skills": [
+"Excel"
+]
+},
+{
+"text": "Led the Bank's business development and SBA certification program, affording a $9.2 million loan growth",
+"category": "BANKING",
+"skills": [
+"Business development"
+]
+},
+{
+"text": "Led contract negotiations with Jack Henry, bank's core system, affording the bank $129 thousand in savings while adding new technology: mobile banking; on-line banking; Check 21; Yellow Hammer; and COGNOS",
+"category": "BANKING",
+"skills": [
+"Contract negotiation"
+]
+},
+{
+"text": "Managed a team of four client service officers responsible for day-to-day operations and onboarding process",
+"category": "BANKING",
+"skills": [
+"Client service"
+]
+},
+{
+"text": "Managed a team of eight client service officers responsible for servicing our base of Commercial Real Estate clients, Mortgage Servicers, and Regulated Cash",
+"category": "BANKING",
+"skills": [
+"Client service",
+"Real estate"
+]
+},
+{
+"text": "Supervised a team of seven client service professionals with a primary focus in delivering excellent client service, improving processes, and leveraging technology",
+"category": "BANKING",
+"skills": [
+"Client service"
+]
+},
+{
+"text": "Supervised and provided direction for six technical direct reports regarding network activities",
+"category": "BANKING",
+"skills": [
+"Networking"
+]
+},
+{
+"text": "Led a team of experienced and motivated private banking professionals dedicated to serving Act 20/22 clients on all suitable financial needs",
+"category": "BANKING",
+"skills": [
+"Motivated"
+]
+},
+{
+"text": "Established a cloud-native, 12-factor architecture of an application deployed on AWS using Elastic Bean Stalk, RDS, SNS, and other related AWS services",
+"category": "BANKING",
+"skills": [
+"AWS",
+"AWS services",
+"Cloud-native"
+]
+},
+{
+"text": "Monitored progress and testing status of 2000+ new applications, serving as bridge between developer and clients to keep stakeholders informed",
+"category": "BANKING",
+"skills": [
+"Stakeholder management"
+]
+},
+{
+"text": "Produced daily report for collateral portfolios totaling over $1.7B utilizing Bloomberg and other in-house systems; and reported them timely and consistently to top-tier clients and upper management",
+"category": "BANKING",
+"skills": [
+"Bloomberg"
+]
+},
+{
+"text": "Achieved revenue growth for our department by taking on 10 additional reinsurance collateral accounts",
+"category": "BANKING",
+"skills": [
+"Revenue growth"
+]
+},
+{
+"text": "Provided support and maintenance for Saratoga, TCL, PCFS 2000, T Soft, Laser Pro Lending, and Micro Soft desktop programs",
+"category": "BANKING",
+"skills": [
+"TCL"
+]
+},
+{
+"text": "Supervised 67-person professional and administrative staff and provided calm and stable leadership through three ownership changes",
+"category": "BANKING",
+"skills": [
+"Leadership",
+"Ownership"
+]
+},
+{
+"text": "Prepared and evaluated compensation reviews, EEO-1 reports, adverse impact analysis, goals progress reports and under-utilization reports to identify risk and provide recommendations to business and HR partners to address potential risk",
+"category": "BANKING",
+"skills": [
+"Compensation"
+]
+},
+{
+"text": "Reduced 30% costs by designing financial process tools, and implementing pricing strategies for process improvement",
+"category": "BANKING",
+"skills": [
+"Process improvement"
+]
+},
+{
+"text": "Recommended customized product portfolios to high net worth clients through financial planning and investment analysis resulting in average client portfolio growth up to 27%",
+"category": "BANKING",
+"skills": [
+"Financial planning"
+]
+},
+{
+"text": "Developed an interactive, online database through R programming to hold 13F and trade data which",
+"category": "BANKING",
+"skills": [
+"Databases",
+"Programming",
+"R"
+]
+},
+{
+"text": "Leveraged strengths in cost-effective marketing management and account negotiations to end each year an average of 15% under budget (without compromising business growth goals)",
+"category": "BANKING",
+"skills": [
+"Negotiation"
+]
+},
+{
+"text": "Operated Bloomberg Terminal to obtain data for 10 stock pitches, technical analyses of securities and industry overviews",
+"category": "BANKING",
+"skills": [
+"Bloomberg"
+]
+},
+{
+"text": "Increased branch non-interest income by 10% with the sale of banking products and excellent client service skills",
+"category": "BANKING",
+"skills": [
+"Client service"
+]
+},
+{
+"text": "Led financial transition for accounts payable, accounts receivable, payroll and general accounting within 6 months; met transition team deadlines",
+"category": "BANKING",
+"skills": [
+"Accounts payable",
+"Accounts receivable"
+]
+},
+{
+"text": "Organized & led annual external audit; reduced audit time by 50% compared to prior year",
+"category": "BANKING",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Provided technical support in part design using CATIA (computer-aided three dimensional interactive applications) for aircraft implementation",
+"category": "AVIATION",
+"skills": [
+"CATIA",
+"Technical support"
+]
+},
+{
+"text": "Analyzed and resolved intricate automated test equipment problems and debugged complex computer generated data all while supporting 19 F/A-18 squadrons and 11 aircraft carriers",
+"category": "AVIATION",
+"skills": [
+"Automation",
+"Test equipment"
+]
+},
+{
+"text": "Awarded for implementing innovative electronic travel claims processing system and coordinating the phase-out of an out-of-date legacy system, saving the US government >$500K",
+"category": "AVIATION",
+"skills": [
+"Claims processing"
+]
+},
+{
+"text": "Planned the detailed logistics coordination between two facilities over 1,750 miles apart for the transfer of 6 x UH-60A+ Blackhawks and associated equipment valued at $37mil",
+"category": "AVIATION",
+"skills": [
+"Logistics"
+]
+},
+{
+"text": "Balanced thousands of man hours of unscheduled maintenance while conducting PMI inspections which allowed the Task Force to fly an astounding 2,000 hours a month with no serious incidents",
+"category": "AVIATION",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Maintained all accounts for over 300 employees and created trackers through excel their inbound and outbound dates",
+"category": "AVIATION",
+"skills": [
+"Excel"
+]
+},
+{
+"text": "Directed the design, development, quality assurance, implementation, and management of approximately 3000 mission critical technical documents within the ASM program",
+"category": "AVIATION",
+"skills": [
+"ASM",
+"Quality assurance"
+]
+},
+{
+"text": "Enforced US Navy quality assurance guidelines for more than 230 maintenance personnel and over 50,000 production man-hours of aircraft scheduled/unscheduled maintenance tasks",
+"category": "AVIATION",
+"skills": [
+"Quality assurance"
+]
+},
+{
+"text": "Conducted over 500 final safe for flight inspections ensuring highest quality of work",
+"category": "AVIATION",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Supervised 16 personnel in performing scheduled/unscheduled maintenance on the Egress and Environmental Control systems of over 300 FA18-A/B/C/D/E/F aircraft",
+"category": "AVIATION",
+"skills": [
+"C",
+"Control Systems"
+]
+},
+{
+"text": "Trained over 800 sailors in aviation maintenance practices and repair of F/A-18A/B/C/D/E/F",
+"category": "AVIATION",
+"skills": [
+"C"
+]
+},
+{
+"text": "Conducted weekly tag-out audits over 200 danger tags and assisted managing ship's force work permits and work packages",
+"category": "AVIATION",
+"skills": [
+"Audit"
+]
+},
+{
+"text": "Trained and qualified over 200 shipboard personnel to properly operate the 9m pistol, 12 gauge shotguns, M-14, M-16 rifle and the M-60 machine gun in support of increased shipboard security measures",
+"category": "AVIATION",
+"skills": [
+"Security"
+]
+},
+{
+"text": "Reviewed and updated testing procedures to ensure safe and successful convoy operations for all designated and personnel resulting in zero incidents and 100% electronic sustainability",
+"category": "AVIATION",
+"skills": [
+"Sustainability"
+]
+},
+{
+"text": "Maintained the custody and control of 114 inmates housed in maximum security unit",
+"category": "AVIATION",
+"skills": [
+"Security"
+]
+},
+{
+"text": "Trained and led a team of six assemblers to quickly and efficiently build landing gear beams",
+"category": "AVIATION",
+"skills": [
+"Beam"
+]
+},
+{
+"text": "Organized and managed compliance, inspections, and repairs for more than 19,500 logistic components installed on 130 U.S",
+"category": "AVIATION",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Developed numerous spreadsheets that assisted the Marine Corps Aviation Branch to streamline the in-service repair process for 130 U.S",
+"category": "AVIATION",
+"skills": [
+"Spreadsheet"
+]
+},
+{
+"text": "Managed and provided technical supervision on the organizations Aircrew Training Plan (ATP), comprised 90 employees",
+"category": "AVIATION",
+"skills": [
+"Supervision"
+]
+},
+{
+"text": "Performed storeroom inventory inspections of 12 storerooms throughout the ship USS Kearsarge upon receiving new Supply Officer",
+"category": "AVIATION",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Coordinated and scheduled training visits, briefings, appointments, correspondences and travel arrangements for the 1st Infantry Division Deputy Commanding General/Senior Commander",
+"category": "AVIATION",
+"skills": [
+"Briefing"
+]
+},
+{
+"text": "Coordinated invoicing, account management of all maintenance and avionics repairs for a FAA 145 repair station",
+"category": "AVIATION",
+"skills": [
+"Account management",
+"Avionics",
+"Invoicing"
+]
+},
+{
+"text": "Supervised day-to-day production activities of up to 23 electronic technicians in the testing, troubleshooting and repair of electronic navigation, communication, radar and weapon systems from various military aircraft",
+"category": "AVIATION",
+"skills": [
+"Communication",
+"Radar",
+"Troubleshoot"
+]
+},
+{
+"text": "Operated full cabin management systems, including the APY-10 Radar, ELetronic Support Measure, Radios, Integrated Friend or Foe Interrogator",
+"category": "AVIATION",
+"skills": [
+"Radar"
+]
+},
+{
+"text": "Performed AS9102 First Article Inspections and prepare all applicable documents for submittal per AS 9100 standards",
+"category": "AVIATION",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Trained junior level Quality Engineers on how to properly organize FAIR packages and also taught them helpful Six Sigma methods",
+"category": "AVIATION",
+"skills": [
+"Six sigma"
+]
+},
+{
+"text": "Processed 9,500 flight requirements, verifying currencies in Aviation Resource Management System with zero delays in status",
+"category": "AVIATION",
+"skills": [
+"Resource management"
+]
+},
+{
+"text": "Managed assembly and field tech personnel during project phases and established reliable and competitive vendor/contractor relationships for project commissioning achieving a margin of 30% savings in company spending",
+"category": "AVIATION",
+"skills": [
+"Commissioning"
+]
+},
+{
+"text": "Managed Chemical 6 (C6) Unit Project from inception to completion for C&J Energy Services frac fleet and reduced downtime by 40%",
+"category": "AVIATION",
+"skills": [
+"C"
+]
+},
+{
+"text": "Managed Hydration Unit Project from inception to completion for C&J Energy Services frac fleet and reduced downtime by 20%",
+"category": "AVIATION",
+"skills": [
+"C"
+]
+},
+{
+"text": "Managed the R&D Frac Pump Testing facility project for the High Pressure and Low Pressure Loop cells from inception to completion for Weir SPM and increased testing efficiency from 40% to 100%",
+"category": "AVIATION",
+"skills": [
+"R"
+]
+},
+{
+"text": "Implemented pump test design changes that eliminated downtown by 80% and increase test output efficiency by 86%",
+"category": "AVIATION",
+"skills": [
+"Test design"
+]
+},
+{
+"text": "Designed tooling fixtures and had ergonomically efficient equipment installed to LEAN Pump Assembly, Pump Paint and Autofrettage areas averaging a 10% increase in work output for all areas combined",
+"category": "AVIATION",
+"skills": [
+"Lean"
+]
+},
+{
+"text": "Managed and supervised 12 Marines that performed maintenance on equipment, and three Marines that performed logistics and embarkation operations",
+"category": "AVIATION",
+"skills": [
+"Logistics"
+]
+},
+{
+"text": "Configured Computer Images for future deploy utilizing Windows Deployment Services (WDS), configured servers with new Operating Systems (Windows Server 2008) and Hard Drive Devices Configured Email and Internet connectivity for end users",
+"category": "AVIATION",
+"skills": [
+"Operating Systems",
+"Windows",
+"Windows server"
+]
+},
+{
+"text": "Managed all operational aspects of Global Hawk high-altitude, long-endurance UAS, (2 operational air vehicles, 3 ground control stations) and scientific payload integration",
+"category": "AVIATION",
+"skills": [
+"Integrations"
+]
+},
+{
+"text": "Planned test programs to evaluate operability, suitability, and engine/airframe integration and compatibility of F-16 propulsion systems",
+"category": "AVIATION",
+"skills": [
+"Integrations"
+]
+},
+{
+"text": "Applied airspeed principles, divided communication shop and electrical shop into two work centers, improving repair time and efficiency by 25%",
+"category": "AVIATION",
+"skills": [
+"Communication"
+]
+},
+{
+"text": "Supervised crew of 15 in the daily\ninspection and servicing of twelve E2-C HawkEye and four C-2A Greyhound\naircraft during 14 detachments",
+"category": "AVIATION",
+"skills": [
+"C",
+"Inspection"
+]
+},
+{
+"text": "Reduced fleet downtime by 30% by maintaining the aircraft in a ready status through improvements to maintenance and inspection processes",
+"category": "AVIATION",
+"skills": [
+"Inspection"
+]
+},
+{
+"text": "Provided direct hardware and software support, installation/configuration support for over 5000 users, computers, laptop, printers, and peripherals",
+"category": "AVIATION",
+"skills": [
+"Software support"
+]
+},
+{
+"text": "Organized and rebuild Oklahoma Counter drug administration and financial records to meet National Guard Bureau standards receiving a 100% in administration and 88% in finance while undergoing evaluation",
+"category": "AVIATION",
+"skills": [
+"Evaluation"
+]
+},
+{
+"text": "Managed and maintained the Personnel Security Management (PSM) net on JPAS for over 5000 personnel, staff and transient",
+"category": "AVIATION",
+"skills": [
+"Security",
+"Security management"
+]
+},
+{
+"text": "Awarded for outstanding performance in providing 166 civilians and 66 foreign nationals with security clearance background checks associated with the Magnum Night Training Exercise",
+"category": "AVIATION",
+"skills": [
+"Background checks",
+"Security",
+"Security clearance"
+]
+},
+{
+"text": "Contributed to the independent review of the Mark 51 Gun Weapon System Magazine Fault Tree Analysis; and, researched and completed the Secure Enclave Session Controller (SESC) System Safety Hazard Analysis Report (SSHAR)",
+"category": "AVIATION",
+"skills": [
+"Hazard analysis",
+"System safety"
+]
+},
+{
+"text": "Provided policy, system safety and environmental expertise to the government lead for the revision of MIL-STD-882D, \"DoD Standard Practice for System Safety.\"",
+"category": "AVIATION",
+"skills": [
+"System safety"
+]
+},
+{
+"text": "Provided system safety support to the LPD 17 Class Topside and Cargo Principal for Safety",
+"category": "AVIATION",
+"skills": [
+"System safety"
+]
+},
+{
+"text": "Supervised team performance in compliance with all applicable safety and security guidelines and standards, including OSHA and 670-1 Army Standard of Procedures",
+"category": "AVIATION",
+"skills": [
+"Security"
+]
+}
+]
+}

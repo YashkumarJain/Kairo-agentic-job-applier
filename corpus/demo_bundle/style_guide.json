@@ -1,0 +1,141 @@
+{
+ "page": {
+  "size": "US Letter",
+  "pages": 1,
+  "font": "Liberation Sans / Arial",
+  "margins_in": {
+   "top": 0.36,
+   "bottom": 0.19,
+   "left": 0.5,
+   "right": 0.25
+  },
+  "fill_rule": "Fill to the bottom of the page; trim by priority, never by shrinking fonts."
+ },
+ "colors": {
+  "name_and_headings": "#16365D",
+  "body": "#111111",
+  "dates_and_tagline": "#454545",
+  "links": "#0562C1"
+ },
+ "sizes_pt": {
+  "entry_title": 9.5,
+  "dates_location": 8.5,
+  "bullet": 9.0,
+  "tagline": 9.0,
+  "contact": 8.0,
+  "leadership_pubs": 8.5
+ },
+ "header": {
+  "name": "YASH DEMO (all caps)",
+  "tagline": "ROLE INTERN | FOCUS AREA | FOCUS AREA [| AVAILABLE MAY–AUG 2027] — all caps, mirrors the job title family",
+  "contact": "Los Angeles, CA | +1 (213) 555-0142 | yash.demo@example.com"
+ },
+ "section_order": [
+  "SUMMARY",
+  "EDUCATION",
+  "<FAMILY> SKILLS",
+  "PROFESSIONAL EXPERIENCE",
+  "PROJECTS",
+  "LEADERSHIP",
+  "PUBLICATIONS AND CERTIFICATIONS"
+ ],
+ "skills_heading_by_family": {
+  "ai": "TECHNICAL SKILLS",
+  "swe": "TECHNICAL SKILLS",
+  "consulting": "CONSULTING AND TECHNICAL SKILLS",
+  "fde": "TECHNICAL AND CUSTOMER DELIVERY SKILLS"
+ },
+ "skills_categories_by_family": {
+  "ai": [
+   "Languages",
+   "ML and Computer Vision",
+   "AI and Document Processing",
+   "Application Development",
+   "Data and Security",
+   "Enterprise Automation"
+  ],
+  "swe": [
+   "Languages and Frameworks",
+   "Databases and Platforms",
+   "APIs and Security",
+   "AI and Engineering",
+   "Enterprise Automation"
+  ],
+  "consulting": [
+   "Business Analysis",
+   "Validation and Compliance",
+   "Enterprise Systems",
+   "Data and Automation",
+   "AI and Controls"
+  ],
+  "fde": [
+   "Languages and Development",
+   "AI and Integration",
+   "Data and Security",
+   "Customer Delivery",
+   "Testing and Release",
+   "Enterprise Systems"
+  ]
+ },
+ "bullets": {
+  "total_range": [
+   14,
+   20
+  ],
+  "words_mean": 20.5,
+  "words_range": [
+   14,
+   30
+  ],
+  "max_chars": 231,
+  "lines": "1-2 lines each",
+  "bold_phrases_per_bullet": [
+   1,
+   3
+  ],
+  "bold_what": "metrics (80+, 92.85%, Top 10, 4 days, 65 automated tests, 15-20+), key tools, scale (global EY teams, five pharmaceutical clients)",
+  "opening": "Past-tense action verb (Designed, Built, Implemented, Integrated, Co-developed, Validated); present tense only for current roles (Audit); -ing verbs only for in-progress work (Extending, Designing)",
+  "structure": "action + what + how/with which tools + result or scale; two clauses joined by a semicolon are common"
+ },
+ "entry_line": "Bold 'Organization - Title' or 'Project - Short description', right side in grey: 'City, Country | Mon YYYY-Mon YYYY'; projects show 'GitHub | Demo' links, no dates (master rule L276); in-progress projects show 'In Progress'.",
+ "one_liners": {
+  "leadership": "Activity: what you did (Mon-Mon YYYY).",
+  "publications": "Title (VENUE, YEAR); Title (VENUE, YEAR). Co-author.",
+  "certifications": "EY AI Engineering Bronze (2025); Microsoft Introduction to Programming Using Python (2021)."
+ },
+ "ats_rules_from_jobscan": [
+  "Tagline starts with the posting's exact job title when it truthfully describes the target role (title match failed in all 10 scans).",
+  "Add a 1-2 line SUMMARY under the contact line: degree in full + exact job title + 1-2 verified strengths; trim a lower-priority bullet to stay on one page.",
+  "Write the degree in full: 'Master of Science in Computer Science' and 'Bachelor of Engineering in Computer Engineering' (abbreviations were not detected).",
+  "Experience heading is 'PROFESSIONAL EXPERIENCE' (Jobscan wants 'Professional Experience' or 'Work History').",
+  "Every work entry uses 'Mon YYYY - Mon YYYY' or 'Mon YYYY - Present'; never 'May-Jun 2020'.",
+  "Use the posting's exact wording for a skill when the profile supports it ('user interfaces', not only 'UI'); Greenhouse, Workday and SmartRecruiters match literally.",
+  "If the posting uses an abbreviation or a long form, include the form it uses; for Workday/Lever write both: 'Natural Language Processing (NLP)'.",
+  "Mention each skill once or twice; repetition never raises an ATS rank and is penalized as stuffing.",
+  "Only add a job keyword if private/skill_evidence.json has evidence for it; place it in the evidenced record. Missing keywords go to the gap report, never into the resume.",
+  "Soft skills only where evidence exists (e.g. Communication <- EY stakeholder work, K-12 teaching).",
+  "At least 5 bullets with a number (measurable-results check); keep 450-750 words.",
+  "Ignore keywords that appear only in legal/EEO/benefits text (e.g. 'consistent with applicable laws').",
+  "Do not build a resume for a job Agent 2 marked blocked (eligibility), unless the user overrides."
+ ],
+ "summary_examples": [
+  "Master of Science in Computer Science student seeking the Forward Deployed Engineer Intern role; 3 years at EY turning stakeholder requirements into deployed workflow automation, plus AI-powered apps with human review."
+ ],
+ "gates": {
+  "ats_match_min": 85,
+  "quality_min": 93,
+  "quality_rule": "combined (0.7 deterministic + 0.3 mean of Gemini and NVIDIA rubric) >= 93 and neither LLM checker below 90",
+  "max_rounds": 4
+ },
+ "truth_rules": [
+  "Resume preferences: use yash.demo@example.com, title-case or sentence-case headings, clear section dividers, selective bold emphasis, and clickable project and demo links. Omit dates from project headings in application resumes.",
+  "Length rule: this master resume is the exception to the one-page limit. Future role-specific resumes should remain one page unless explicitly requested otherwise.",
+  "Accuracy rule: retain team ownership and project status. Do not turn proposed features, intended deployments, or coursework targets into completed achievements. Do not transfer another team member’s experience into this profile.",
+  "Corrections preserved: no completed bank-reconciliation automation is claimed; DocMind and the space-survey automation are separate; the face-mask project does not have a verified 99% benchmark; an older insurance-regression “accuracy” figure is omitted because the metric definition is unclear. The IRJET publication date is September 2023.",
+  "Use only facts in private/profile.json; each bullet must cite the record ids it came from.",
+  "Numbers may be combined only arithmetically from stated numbers (50+ SAP + 30+ LabWare = 80+ test scripts).",
+  "Team work stays team work: Co-developed / Contributed / with a team.",
+  "Status words must match the record: completed -> past tense; in_progress -> 'Building/Extending', 'In Progress'; planned -> never on the resume as work done.",
+  "No hidden text, white text, or keyword lists that are not backed by experience."
+ ]
+}

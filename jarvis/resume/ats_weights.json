@@ -1,0 +1,135 @@
+{
+ "weights": {
+  "hard": 0.4,
+  "soft": 0.2,
+  "search": 0.25,
+  "tips": 0.15
+ },
+ "in_sample_mae": 2.93,
+ "leave_one_out_mae": 3.77,
+ "spearman_in_sample": 0.921,
+ "pairs": [
+  {
+   "pair": "01",
+   "jobscan": 55,
+   "fit": 56.1,
+   "loo": 56.1
+  },
+  {
+   "pair": "02",
+   "jobscan": 57,
+   "fit": 58.7,
+   "loo": 58.7
+  },
+  {
+   "pair": "03",
+   "jobscan": 31,
+   "fit": 32.6,
+   "loo": 32.6
+  },
+  {
+   "pair": "04",
+   "jobscan": 26,
+   "fit": 25.7,
+   "loo": 25.7
+  },
+  {
+   "pair": "05",
+   "jobscan": 36,
+   "fit": 36.9,
+   "loo": 36.9
+  },
+  {
+   "pair": "06",
+   "jobscan": 30,
+   "fit": 35.7,
+   "loo": 37.1
+  },
+  {
+   "pair": "07",
+   "jobscan": 25,
+   "fit": 20.5,
+   "loo": 17.9
+  },
+  {
+   "pair": "08",
+   "jobscan": 44,
+   "fit": 36.6,
+   "loo": 34.3
+  },
+  {
+   "pair": "09",
+   "jobscan": 39,
+   "fit": 43.8,
+   "loo": 43.8
+  },
+  {
+   "pair": "10",
+   "jobscan": 25,
+   "fit": 26.3,
+   "loo": 28.4
+  }
+ ],
+ "features": {
+  "01": {
+   "hard": 0.841,
+   "soft": 0.0,
+   "search": 0.5,
+   "tips": 0.667
+  },
+  "02": {
+   "hard": 0.738,
+   "soft": 0.333,
+   "search": 0.5,
+   "tips": 0.667
+  },
+  "03": {
+   "hard": 0.502,
+   "soft": 0.0,
+   "search": 0.1,
+   "tips": 0.667
+  },
+  "04": {
+   "hard": 0.33,
+   "soft": 0.0,
+   "search": 0.3,
+   "tips": 0.333
+  },
+  "05": {
+   "hard": 0.609,
+   "soft": 0.0,
+   "search": 0.1,
+   "tips": 0.667
+  },
+  "06": {
+   "hard": 0.581,
+   "soft": 0.0,
+   "search": 0.1,
+   "tips": 0.667
+  },
+  "07": {
+   "hard": 0.199,
+   "soft": 0.0,
+   "search": 0.1,
+   "tips": 0.667
+  },
+  "08": {
+   "hard": 0.602,
+   "soft": 0.0,
+   "search": 0.1,
+   "tips": 0.667
+  },
+  "09": {
+   "hard": 0.579,
+   "soft": 0.157,
+   "search": 0.3,
+   "tips": 0.667
+  },
+  "10": {
+   "hard": 0.221,
+   "soft": 0.0,
+   "search": 0.3,
+   "tips": 0.667
+  }
+ }
+}

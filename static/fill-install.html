@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Install Kairo Fill</title>
+<style>:root{--a:#00b7ff}body{margin:0;background:#000;color:#ededed;font:15px/1.55 system-ui,sans-serif;padding:20px 16px 60px}
+main{max-width:720px;margin:0 auto}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;color:var(--a);margin:26px 0 8px}
+.muted{color:#a0a0a0}ol{padding-left:20px}li{margin:6px 0}code{background:#111;border:1px solid #222;border-radius:4px;padding:1px 5px}
+.btn{display:inline-block;background:var(--a);color:#00121c;font-weight:700;border-radius:8px;padding:10px 14px;text-decoration:none;border:0;font-size:15px;margin:6px 8px 6px 0;cursor:pointer}
+.q{background:#151515;color:#eee;border:1px solid #333}textarea{width:100%;height:90px;background:#0a0a0a;color:#9ad;border:1px solid #222;border-radius:6px;font:12px monospace}
+.card{border:1px solid #0d4560;border-radius:10px;padding:14px 16px;background:#050505;margin-top:10px}</style></head>
+<body><main>
+<h1>Kairo Fill</h1>
+<p class="muted">Fills application forms (Workday, iCIMS, company pages, anything the agent could not submit) with your approved answers and tailored resume. You check it and press Submit. Connected to <code>__ORIGIN__</code>.</p>
+
+<h2>Android (Chrome) – one-time setup</h2>
+<div class="card"><ol>
+<li>Sign in to Kairo in Chrome on your phone (same browser).</li>
+<li>Tap <b>Copy Kairo Fill</b> below.</li>
+<li>Bookmark any page: Chrome menu ⋮ → ☆. Then ⋮ → <b>Bookmarks</b>, press and hold the new bookmark → <b>Edit</b>.</li>
+<li>Name it <b>Kairo Fill</b>. Clear the URL box and paste. Save.</li>
+<li>On an application page: tap the address bar, type <b>Kairo Fill</b> and tap the bookmark in the list (the one with the star). A small panel appears → <b>Fill this form</b> → confirm in the Kairo tab.</li>
+</ol>
+<button class="btn" id="copy">Copy Kairo Fill</button><span id="copied" class="muted"></span>
+<details><summary class="muted">Show the code</summary><textarea id="code" readonly></textarea></details></div>
+
+<h2>Laptop (Chrome)</h2>
+<div class="card"><p><b>Option 1 – extension (one click):</b></p>
+<a class="btn" href="/fill/kairo-fill-extension.zip">Download Kairo Fill for Chrome</a>
+<ol><li>Unzip it.</li><li>Open <code>chrome://extensions</code>, turn on <b>Developer mode</b>, click <b>Load unpacked</b>, choose the <code>kairo-fill</code> folder (remove the old Kairo Fill first).</li>
+<li>Sign in to Kairo in the same Chrome. Pin the extension.</li>
+<li>Click the Kairo Fill icon → <b>Apply to all prepared jobs</b>. It opens each job in a background tab, fills it, answers new questions from your records, enters emailed security codes from Gmail and submits (when auto-submit is on). Keep Chrome open; one job at a time, at a person's pace.</li>
+<li>Or on any application page: Kairo Fill icon → <b>Fill this page</b>.</li></ol>
+<p><b>Option 2 – bookmark:</b> drag this button to your bookmarks bar: <a class="btn q" id="bm" href="#">Kairo Fill</a></p></div>
+
+<h2>What it does and doesn't do</h2>
+<ul class="muted"><li>Every time, the Kairo tab asks you to confirm the site before any answer leaves Kairo.</li>
+<li>Blue outline = written for you (read it). Orange outline = left for you.</li>
+<li>The bookmark never presses Submit. The extension's <b>Apply to all</b> submits only when auto-submit is on and every required question has an answer from your records. Neither ever solves CAPTCHAs: a visible CAPTCHA leaves the tab open for you, and only fills your job-site password on sign-up/sign-in forms after you confirm.</li>
+<li>Multi-page forms (Workday): tap Fill again on each page.</li></ul>
+</main>
+<script>
+const BM = __BOOKMARKLET_JSON__;
+document.getElementById("code").value = BM; document.getElementById("bm").href = BM;
+document.getElementById("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText(BM); document.getElementById("copied").textContent = " Copied - now paste it as the bookmark URL."; }
+  catch (e) { const t = document.getElementById("code"); t.parentElement.open = true; t.select(); document.execCommand("copy"); document.getElementById("copied").textContent = " Copied."; }
+};
+</script></body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Kairo Fill</title>
+<style>body{margin:0;background:#000;color:#eee;font:16px/1.5 system-ui,sans-serif;padding:24px 16px}h1{font-size:20px;color:#00b7ff;margin:0 0 8px}
+.card{border:1px solid #0d4560;border-radius:10px;padding:16px;max-width:520px;background:#050505}.muted{color:#aaa;font-size:14px}
+button{background:#00b7ff;color:#00121c;border:0;border-radius:8px;padding:12px 16px;font-weight:700;font-size:16px;margin:12px 8px 0 0}
+button.q{background:#1a1a1a;color:#eee;border:1px solid #333}.host{font-weight:700;color:#fff;word-break:break-all}.err{color:#ff6b7a}</style></head>
+<body><div class="card"><h1>Kairo Fill</h1><div id="body"><p class="muted">Connecting…</p></div></div>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search), origin = q.get("o") || "", mode = q.get("m") || "fill";
+  const body = document.getElementById("body"), op = window.opener;
+  const host = (() => { try { return new URL(origin).host; } catch (e) { return ""; } })();
+  const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  if (!op || !host) { body.innerHTML = '<p class="err">Open this from the Kairo Fill button on an application page.</p>'; return; }
+  const me = await fetch("/api/me").then((r) => r.json()).catch(() => ({}));
+  if (me.mode !== "owner") { body.innerHTML = '<p class="err">Sign in to Kairo in this browser first.</p><p><a href="/" target="_blank" style="color:#00b7ff">Open Kairo and sign in</a>, then tap Fill again.</p>'; return; }
+  let msg = null;
+  window.addEventListener("message", (ev) => { if (ev.origin === origin && ev.data && ev.data.jarvis) { msg = ev.data; show(); } });
+  op.postMessage({ jarvis: 1, type: "ready" }, origin);
+  function show() {
+    const pw = (msg.fields || []).some((f) => f.kind === "password");
+    body.innerHTML = msg.type === "mark"
+      ? `<p>Mark the application on <span class="host">${esc(host)}</span> as <b>applied</b>?</p><p class="muted">${esc(msg.title)}</p><button id="ok">Yes, I submitted it</button><button class="q" id="no">Cancel</button>`
+      : `<p>Send your application answers${pw ? ", <b>your job-site password</b>," : ""} and resume to <span class="host">${esc(host)}</span>?</p>
+         <p class="muted">${esc(msg.title)} · ${(msg.fields || []).length} questions. Only confirm on the employer's real application page.</p>
+         <button id="ok">Send my answers</button><button class="q" id="no">Cancel</button>`;
+    document.getElementById("no").onclick = () => { op.postMessage({ jarvis: 1, type: "error", error: "Cancelled." }, origin); window.close(); };
+    document.getElementById("ok").onclick = go;
+  }
+  async function go() {
+    body.innerHTML = '<p class="muted">Working…</p>';
+    try {
+      const path = msg.type === "mark" ? "/api/fill/mark-applied" : "/api/fill/resolve";
+      const r = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: msg.url, title: msg.title, fields: msg.fields, key: msg.key }) });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.detail || ("HTTP " + r.status));
+      op.postMessage(Object.assign({ jarvis: 1, type: msg.type === "mark" ? "marked" : "answers", ok: true }, d), origin);
+      body.innerHTML = '<p>Done. Going back to the application…</p>';
+      setTimeout(() => window.close(), 700);
+    } catch (e) {
+      op.postMessage({ jarvis: 1, type: "error", error: e.message }, origin);
+      body.innerHTML = `<p class="err">${esc(e.message)}</p>`;
+    }
+  }
+})();
+</script></body></html>

@@ -1,0 +1,856 @@
+{
+ "label": "DEMO DATA - fictional company and posting",
+ "built": "2026-10-26",
+ "jobs": [
+  {
+   "key": "10acd912df5463fd",
+   "company": "Northwind Robotics (Demo)",
+   "title": "Software Engineer Intern",
+   "family": "swe",
+   "location": "Austin, TX",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nNorthwind Robotics (Demo) is hiring a Software Engineer Intern for Summer 2027 (12 weeks, Austin, TX). You will build backend services and REST APIs in Python and FastAPI, write unit tests with pytest and ship features with Docker. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, SQL, REST APIs, Git. Nice to have: PostgreSQL, CI/CD, GitHub Actions. ",
+   "found_at": 1793048797.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": {
+    "summary": "Software Engineer Intern at Northwind Robotics (Demo). Key skills: Computer Science, API, Python, REST APIs, Docker, FastAPI. (Demo: deterministic template summary.)",
+    "good": [
+     "Records show Computer Science, API, Python, REST APIs, Docker, FastAPI"
+    ],
+    "lacking": [
+     "Not shown in records: CI/CD, Git, Robotics"
+    ],
+    "advice": "Demo data - sample analysis of a fictional posting.",
+    "eligibility": {
+     "status": "eligible",
+     "findings": []
+    },
+    "keywords": [
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "API",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     },
+     {
+      "skill": "REST",
+      "required": false
+     },
+     {
+      "skill": "REST APIs",
+      "required": false
+     },
+     {
+      "skill": "Backend services",
+      "required": false
+     },
+     {
+      "skill": "CI/CD",
+      "required": false
+     },
+     {
+      "skill": "Docker",
+      "required": false
+     },
+     {
+      "skill": "FastAPI",
+      "required": false
+     },
+     {
+      "skill": "Git",
+      "required": false
+     },
+     {
+      "skill": "Github",
+      "required": false
+     },
+     {
+      "skill": "Github actions",
+      "required": false
+     },
+     {
+      "skill": "PostgreSQL",
+      "required": false
+     },
+     {
+      "skill": "Pytest",
+      "required": false
+     },
+     {
+      "skill": "Robotics",
+      "required": false
+     },
+     {
+      "skill": "SQL",
+      "required": false
+     }
+    ],
+    "have": [
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "API",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     },
+     {
+      "skill": "REST APIs",
+      "required": false
+     },
+     {
+      "skill": "Docker",
+      "required": false
+     },
+     {
+      "skill": "FastAPI",
+      "required": false
+     },
+     {
+      "skill": "Github",
+      "required": false
+     },
+     {
+      "skill": "PostgreSQL",
+      "required": false
+     },
+     {
+      "skill": "SQL",
+      "required": false
+     }
+    ],
+    "missing": [
+     {
+      "skill": "CI/CD",
+      "required": false
+     },
+     {
+      "skill": "Git",
+      "required": false
+     },
+     {
+      "skill": "Robotics",
+      "required": false
+     }
+    ],
+    "match_pct": 75,
+    "llm": null,
+    "at": 1793048798.7247477,
+    "demo": true
+   },
+   "application": {
+    "status": "applied",
+    "ats_match": 90.5
+   },
+   "screening": "analyzed",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "a2154134d07d2f0f",
+   "company": "Blue Harbor AI (Demo)",
+   "title": "Machine Learning Engineer Intern",
+   "family": "ai",
+   "location": "San Francisco, CA",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nBlue Harbor AI (Demo) is hiring a Machine Learning Engineer Intern for Summer 2027 (12 weeks, San Francisco, CA). You will train and evaluate PyTorch models, build retrieval-augmented generation pipelines with LangChain and measure precision and recall. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, PyTorch, machine learning, RAG. Nice to have: LangGraph, LLM evaluation. ",
+   "found_at": 1793048737.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": {
+    "summary": "Machine Learning Engineer Intern at Blue Harbor AI (Demo). Key skills: Machine learning, Computer Science, Pytorch, RAG, Large language models, Python. (Demo: deterministic template summary.)",
+    "good": [
+     "Records show Machine learning, Computer Science, Pytorch, RAG, Large language models, Python"
+    ],
+    "lacking": [
+     "Not shown in records: AI, Artificial intelligence, Evaluation"
+    ],
+    "advice": "Demo data - sample analysis of a fictional posting.",
+    "eligibility": {
+     "status": "eligible",
+     "findings": []
+    },
+    "keywords": [
+     {
+      "skill": "Machine learning",
+      "required": true
+     },
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "Pytorch",
+      "required": false
+     },
+     {
+      "skill": "RAG",
+      "required": false
+     },
+     {
+      "skill": "AI",
+      "required": false
+     },
+     {
+      "skill": "Artificial intelligence",
+      "required": false
+     },
+     {
+      "skill": "Evaluation",
+      "required": false
+     },
+     {
+      "skill": "LangChain",
+      "required": false
+     },
+     {
+      "skill": "LangGraph",
+      "required": false
+     },
+     {
+      "skill": "Large language models",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     }
+    ],
+    "have": [
+     {
+      "skill": "Machine learning",
+      "required": true
+     },
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "Pytorch",
+      "required": false
+     },
+     {
+      "skill": "RAG",
+      "required": false
+     },
+     {
+      "skill": "Large language models",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     }
+    ],
+    "missing": [
+     {
+      "skill": "AI",
+      "required": false
+     },
+     {
+      "skill": "Artificial intelligence",
+      "required": false
+     },
+     {
+      "skill": "Evaluation",
+      "required": false
+     }
+    ],
+    "match_pct": 67,
+    "llm": null,
+    "at": 1793048809.0645502,
+    "demo": true
+   },
+   "application": {
+    "status": "resume_ready",
+    "ats_match": 100.0
+   },
+   "screening": "analyzed",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "215f1499bc79844a",
+   "company": "Cedar Data Co (Demo)",
+   "title": "Data Engineering Intern",
+   "family": "data_eng",
+   "location": "Remote (US)",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nCedar Data Co (Demo) is hiring a Data Engineering Intern for Summer 2027 (12 weeks, Remote (US)). You will write ETL jobs in Python and SQL that load data into PostgreSQL, add data-quality checks and build dashboards. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, SQL, ETL, pandas. Nice to have: Airflow, Flask. ",
+   "found_at": 1793048677.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": {
+    "summary": "Data Engineering Intern at Cedar Data Co (Demo). Key skills: Computer Science, Python, SQL, Pandas, PostgreSQL. (Demo: deterministic template summary.)",
+    "good": [
+     "Records show Computer Science, Python, SQL, Pandas, PostgreSQL"
+    ],
+    "lacking": [],
+    "advice": "Demo data - sample analysis of a fictional posting.",
+    "eligibility": {
+     "status": "eligible",
+     "findings": []
+    },
+    "keywords": [
+     {
+      "skill": "Data engineering",
+      "required": true
+     },
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "ETL",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     },
+     {
+      "skill": "SQL",
+      "required": false
+     },
+     {
+      "skill": "Airflow",
+      "required": false
+     },
+     {
+      "skill": "Dashboard",
+      "required": false
+     },
+     {
+      "skill": "Data quality",
+      "required": false
+     },
+     {
+      "skill": "Flask",
+      "required": false
+     },
+     {
+      "skill": "Pandas",
+      "required": false
+     },
+     {
+      "skill": "PostgreSQL",
+      "required": false
+     }
+    ],
+    "have": [
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "Python",
+      "required": false
+     },
+     {
+      "skill": "SQL",
+      "required": false
+     },
+     {
+      "skill": "Pandas",
+      "required": false
+     },
+     {
+      "skill": "PostgreSQL",
+      "required": false
+     }
+    ],
+    "missing": [],
+    "match_pct": 100,
+    "llm": null,
+    "at": 1793048811.6408005,
+    "demo": true
+   },
+   "application": {
+    "status": "incomplete",
+    "ats_match": 100.0
+   },
+   "screening": "analyzed",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "38e14c4b72761181",
+   "company": "Lumen Health Tech (Demo)",
+   "title": "Forward Deployed Engineer Intern",
+   "family": "fde",
+   "location": "Boston, MA",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nLumen Health Tech (Demo) is hiring a Forward Deployed Engineer Intern for Summer 2027 (12 weeks, Boston, MA). You will work with customers to gather requirements, integrate our platform with their systems and deliver features end to end. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, APIs, stakeholder communication. Nice to have: React, FastAPI. ",
+   "found_at": 1793048617.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": null,
+   "application": null,
+   "screening": "pending",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "9d24f26ea68518d3",
+   "company": "Granite Fintech (Demo)",
+   "title": "Full-Stack Engineer Intern",
+   "family": "fullstack",
+   "location": "New York, NY",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nGranite Fintech (Demo) is hiring a Full-Stack Engineer Intern for Summer 2027 (12 weeks, New York, NY). You will build React and TypeScript features backed by Node.js and Express APIs with PostgreSQL. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with TypeScript, React, Node.js, SQL. Nice to have: JWT authentication, Jest. ",
+   "found_at": 1793048557.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": null,
+   "application": null,
+   "screening": "pending",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "8a03a673f289bdda",
+   "company": "Orbit Analytics (Demo)",
+   "title": "Data Science Intern",
+   "family": "data_science",
+   "location": "Chicago, IL",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nOrbit Analytics (Demo) is hiring a Data Science Intern for Summer 2027 (12 weeks, Chicago, IL). You will build forecasting models with scikit-learn and pandas and explain model errors to stakeholders. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, pandas, scikit-learn, statistics. Nice to have: time series, A/B testing. ",
+   "found_at": 1793048497.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": {
+    "summary": "Data Science Intern at Orbit Analytics (Demo). Key skills: Computer Science, Pandas, scikit-learn, Analytics, Python, Stakeholder management. (Demo: deterministic template summary.)",
+    "good": [
+     "Records show Computer Science, Pandas, scikit-learn, Analytics, Python"
+    ],
+    "lacking": [
+     "Not shown in records: Stakeholder management, Statistics"
+    ],
+    "advice": "Demo data - sample analysis of a fictional posting.",
+    "eligibility": {
+     "status": "eligible",
+     "findings": []
+    },
+    "keywords": [
+     {
+      "skill": "Data science",
+      "required": true
+     },
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "Pandas",
+      "required": false
+     },
+     {
+      "skill": "scikit-learn",
+      "required": false
+     },
+     {
+      "skill": "A/B testing",
+      "required": false
+     },
+     {
+      "skill": "Analytics",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     },
+     {
+      "skill": "Stakeholder management",
+      "required": false
+     },
+     {
+      "skill": "Statistics",
+      "required": false
+     },
+     {
+      "skill": "Time series",
+      "required": false
+     }
+    ],
+    "have": [
+     {
+      "skill": "Computer Science",
+      "required": true
+     },
+     {
+      "skill": "Pandas",
+      "required": false
+     },
+     {
+      "skill": "scikit-learn",
+      "required": false
+     },
+     {
+      "skill": "Analytics",
+      "required": false
+     },
+     {
+      "skill": "Python",
+      "required": false
+     }
+    ],
+    "missing": [
+     {
+      "skill": "Stakeholder management",
+      "required": false
+     },
+     {
+      "skill": "Statistics",
+      "required": false
+     }
+    ],
+    "match_pct": 71,
+    "llm": null,
+    "at": 1793048813.994788,
+    "demo": true
+   },
+   "application": {
+    "status": "rejected",
+    "ats_match": 90.0
+   },
+   "screening": "analyzed",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "d5711bca75483504",
+   "company": "Federal Systems Lab (Demo)",
+   "title": "Software Engineer Intern",
+   "family": "swe",
+   "location": "Arlington, VA",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "blocked",
+   "warnings": [],
+   "findings": [
+    {
+     "rule": "citizenship_required",
+     "quote": "U.S. citizenship is required for this position due to government contract requirements."
+    }
+   ],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nFederal Systems Lab (Demo) is hiring a Software Engineer Intern for Summer 2027 (12 weeks, Arlington, VA). You will develop internal tools in Python. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, Linux. Nice to have: C++. U.S. citizenship is required for this position due to government contract requirements.",
+   "found_at": 1793048437.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": null,
+   "application": null,
+   "screening": "rejected",
+   "screening_reason": "citizenship required",
+   "demo": true
+  },
+  {
+   "key": "59b50dc1b2b58547",
+   "company": "Pinecrest Software (Demo)",
+   "title": "Backend Engineer Intern",
+   "family": "swe",
+   "location": "Seattle, WA",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "eligible",
+   "warnings": [],
+   "findings": [],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nPinecrest Software (Demo) is hiring a Backend Engineer Intern for Summer 2027 (12 weeks, Seattle, WA). You will build Python microservices. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, Docker. Nice to have: Kubernetes. This position is open only to students currently enrolled in a Bachelor's degree program.",
+   "found_at": 1793048377.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": null,
+   "application": null,
+   "screening": "pending",
+   "screening_reason": null,
+   "demo": true
+  },
+  {
+   "key": "3d40d973fe40045c",
+   "company": "Summit Cloud (Demo)",
+   "title": "Cloud Engineer Intern",
+   "family": "swe",
+   "location": "Denver, CO",
+   "posted": "2026-10-20",
+   "apply_url": null,
+   "source": "demo",
+   "eligibility": "blocked",
+   "warnings": [],
+   "findings": [
+    {
+     "rule": "no_sponsorship_now_or_future",
+     "quote": "We are unable to sponsor or take over sponsorship of an employment visa now or in the future."
+    }
+   ],
+   "top_keywords": [],
+   "sponsorship_note": null,
+   "salary": null,
+   "description": "[DEMO DATA - fictional company and posting]\nSummit Cloud (Demo) is hiring a Cloud Engineer Intern for Summer 2027 (12 weeks, Denver, CO). You will automate cloud infrastructure with Python. Requirements: currently pursuing a Bachelor's, Master's or PhD in Computer Science or a related field; experience with Python, AWS. Nice to have: Terraform. We are unable to sponsor or take over sponsorship of an employment visa now or in the future.",
+   "found_at": 1793048317.5605366,
+   "run_id": "demo-seed",
+   "state": "new",
+   "analysis": null,
+   "application": null,
+   "screening": "rejected",
+   "screening_reason": "no sponsorship now or future",
+   "demo": true
+  }
+ ],
+ "applications": [
+  {
+   "key": "10acd912df5463fd",
+   "company": "Northwind Robotics (Demo)",
+   "title": "Software Engineer Intern",
+   "apply_url": "",
+   "family": "swe",
+   "location": "Austin, TX",
+   "created": 1793045197.5605366,
+   "updated": 1793046997.5605366,
+   "status": "applied",
+   "history": [
+    {
+     "status": "resume_ready",
+     "at": 1793045197.5605366
+    },
+    {
+     "status": "applied",
+     "at": 1793046997.5605366
+    }
+   ],
+   "notes": "Submitted on the company site (demo).",
+   "applied_at": 1793046997.5605366,
+   "rejection_note": null,
+   "ats_match": 90.5,
+   "jobscan_estimate": 90.5,
+   "quality": 93.3,
+   "gate_ok": true,
+   "fill": 0.904,
+   "gaps": [],
+   "fixes": [
+    "Remove unsupported skill: Software engineering",
+    "Remove unsupported skill: Enterprise systems"
+   ],
+   "tailoring": {
+    "note": "Demo: selection and order tailored; wording kept as written."
+   },
+   "resume_name": "Alex_Rivera_Northwind_Robotics_Demo_Software_Engineer_Intern.docx",
+   "report_name": "Alex_Rivera_Northwind_Robotics_Demo_Software_Engineer_Intern_score_report.docx",
+   "versions": 1,
+   "demo": true
+  },
+  {
+   "key": "a2154134d07d2f0f",
+   "company": "Blue Harbor AI (Demo)",
+   "title": "Machine Learning Engineer Intern",
+   "apply_url": "",
+   "family": "ai",
+   "location": "San Francisco, CA",
+   "created": 1793045197.5605366,
+   "updated": 1793046997.5605366,
+   "status": "resume_ready",
+   "history": [
+    {
+     "status": "resume_ready",
+     "at": 1793045197.5605366
+    }
+   ],
+   "notes": "",
+   "applied_at": null,
+   "rejection_note": null,
+   "ats_match": 100.0,
+   "jobscan_estimate": 100.0,
+   "quality": 94.6,
+   "gate_ok": true,
+   "fill": 0.918,
+   "gaps": [],
+   "fixes": [
+    "Remove unsupported skill: Software engineering",
+    "Remove unsupported skill: Enterprise systems"
+   ],
+   "tailoring": {
+    "note": "Demo: selection and order tailored; wording kept as written."
+   },
+   "resume_name": "Alex_Rivera_Blue_Harbor_AI_Demo_Machine_Learning_Engineer_Intern.docx",
+   "report_name": "Alex_Rivera_Blue_Harbor_AI_Demo_Machine_Learning_Engineer_Intern_score_report.docx",
+   "versions": 1,
+   "demo": true
+  },
+  {
+   "key": "215f1499bc79844a",
+   "company": "Cedar Data Co (Demo)",
+   "title": "Data Engineering Intern",
+   "apply_url": "",
+   "family": "data_eng",
+   "location": "Remote (US)",
+   "created": 1793045197.5605366,
+   "updated": 1793046997.5605366,
+   "status": "incomplete",
+   "history": [
+    {
+     "status": "resume_ready",
+     "at": 1793045197.5605366
+    },
+    {
+     "status": "incomplete",
+     "at": 1793046997.5605366
+    }
+   ],
+   "notes": "Started the online form, profile questions left (demo).",
+   "applied_at": null,
+   "rejection_note": null,
+   "ats_match": 100.0,
+   "jobscan_estimate": 100.0,
+   "quality": 94.2,
+   "gate_ok": true,
+   "fill": 0.932,
+   "gaps": [],
+   "fixes": [
+    "Remove unsupported skill: Software engineering",
+    "Remove unsupported skill: Enterprise systems"
+   ],
+   "tailoring": {
+    "note": "Demo: selection and order tailored; wording kept as written."
+   },
+   "resume_name": "Alex_Rivera_Cedar_Data_Co_Demo_Data_Engineering_Intern.docx",
+   "report_name": "Alex_Rivera_Cedar_Data_Co_Demo_Data_Engineering_Intern_score_report.docx",
+   "versions": 1,
+   "demo": true
+  },
+  {
+   "key": "8a03a673f289bdda",
+   "company": "Orbit Analytics (Demo)",
+   "title": "Data Science Intern",
+   "apply_url": "",
+   "family": "data_science",
+   "location": "Chicago, IL",
+   "created": 1793045197.5605366,
+   "updated": 1793046997.5605366,
+   "status": "rejected",
+   "history": [
+    {
+     "status": "resume_ready",
+     "at": 1793045197.5605366
+    },
+    {
+     "status": "rejected",
+     "at": 1793046997.5605366
+    }
+   ],
+   "notes": "Employer email: position filled (demo).",
+   "applied_at": null,
+   "rejection_note": "Employer email: position filled (demo).",
+   "ats_match": 90.0,
+   "jobscan_estimate": 90.0,
+   "quality": 92.2,
+   "gate_ok": true,
+   "fill": 0.904,
+   "gaps": [],
+   "fixes": [
+    "Remove unsupported skill: Software engineering",
+    "Remove unsupported skill: Enterprise systems"
+   ],
+   "tailoring": {
+    "note": "Demo: selection and order tailored; wording kept as written."
+   },
+   "resume_name": "Alex_Rivera_Orbit_Analytics_Demo_Data_Science_Intern.docx",
+   "report_name": "Alex_Rivera_Orbit_Analytics_Demo_Data_Science_Intern_score_report.docx",
+   "versions": 1,
+   "demo": true
+  }
+ ],
+ "files": {
+  "10acd912df5463fd": {
+   "resume": "Alex_Rivera_Northwind_Robotics_Demo_Software_Engineer_Intern.docx",
+   "report": "Alex_Rivera_Northwind_Robotics_Demo_Software_Engineer_Intern_score_report.docx"
+  },
+  "a2154134d07d2f0f": {
+   "resume": "Alex_Rivera_Blue_Harbor_AI_Demo_Machine_Learning_Engineer_Intern.docx",
+   "report": "Alex_Rivera_Blue_Harbor_AI_Demo_Machine_Learning_Engineer_Intern_score_report.docx"
+  },
+  "215f1499bc79844a": {
+   "resume": "Alex_Rivera_Cedar_Data_Co_Demo_Data_Engineering_Intern.docx",
+   "report": "Alex_Rivera_Cedar_Data_Co_Demo_Data_Engineering_Intern_score_report.docx"
+  },
+  "8a03a673f289bdda": {
+   "resume": "Alex_Rivera_Orbit_Analytics_Demo_Data_Science_Intern.docx",
+   "report": "Alex_Rivera_Orbit_Analytics_Demo_Data_Science_Intern_score_report.docx"
+  }
+ },
+ "conversation": [
+  {
+   "role": "user",
+   "text": "Which of my demo applications needs attention?"
+  },
+  {
+   "role": "assistant",
+   "text": "Sample conversation (demo data, not a live answer): the Cedar Data Co (Demo) application is marked Incomplete - the profile questions were left unfinished. Northwind Robotics (Demo) is Applied, and Blue Harbor AI (Demo) has a resume ready but nothing submitted."
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Kairo · Job search agents</title>
+<script>/* theme before first paint: dark by default, your choice remembered on this device */
+try { var t = localStorage.getItem("kairo_theme"); document.documentElement.dataset.theme = t === "light" ? "light" : "dark"; }
+catch (e) { document.documentElement.dataset.theme = "dark"; }</script>
+<link rel="stylesheet" href="/static/style.css?v=20261120a">
+<link rel="stylesheet" href="/static/kairo.css?v=20261120a">
+</head>
+<body>
+<div class="kscene" aria-hidden="true"><div class="kglow g1"></div><div class="kglow g2"></div><svg class="kwaves" viewBox="0 0 1600 1000" preserveAspectRatio="none"><g class="kwv" style="animation-duration:46s"><path d="M0,445 L40,454 L80,459 L120,459 L160,457 L200,453 L240,449 L280,447 L320,448 L360,452 L400,458 L440,466 L480,473 L520,477 L560,478 L600,474 L640,466 L680,454 L720,441 L760,427 L800,415 L840,406 L880,401 L920,401 L960,403 L1000,407 L1040,411 L1080,413 L1120,412 L1160,408 L1200,402 L1240,394 L1280,387 L1320,383 L1360,382 L1400,386 L1440,394 L1480,406 L1520,419 L1560,433 L1600,445 L1640,454 L1680,459 L1720,459 L1760,457 L1800,453 L1840,449 L1880,447 L1920,448 L1960,452 L2000,458 L2040,466 L2080,473 L2120,477 L2160,478 L2200,474 L2240,466 L2280,454 L2320,441 L2360,427 L2400,415 L2440,406 L2480,401 L2520,401 L2560,403 L2600,407 L2640,411 L2680,413 L2720,412 L2760,408 L2800,402 L2840,394 L2880,387 L2920,383 L2960,382 L3000,386 L3040,394 L3080,406 L3120,419 L3160,433 L3200,445 L3200,1000 L0,1000 Z" fill="#1380c8" fill-opacity="0.3"/><path d="M0,445 L40,454 L80,459 L120,459 L160,457 L200,453 L240,449 L280,447 L320,448 L360,452 L400,458 L440,466 L480,473 L520,477 L560,478 L600,474 L640,466 L680,454 L720,441 L760,427 L800,415 L840,406 L880,401 L920,401 L960,403 L1000,407 L1040,411 L1080,413 L1120,412 L1160,408 L1200,402 L1240,394 L1280,387 L1320,383 L1360,382 L1400,386 L1440,394 L1480,406 L1520,419 L1560,433 L1600,445 L1640,454 L1680,459 L1720,459 L1760,457 L1800,453 L1840,449 L1880,447 L1920,448 L1960,452 L2000,458 L2040,466 L2080,473 L2120,477 L2160,478 L2200,474 L2240,466 L2280,454 L2320,441 L2360,427 L2400,415 L2440,406 L2480,401 L2520,401 L2560,403 L2600,407 L2640,411 L2680,413 L2720,412 L2760,408 L2800,402 L2840,394 L2880,387 L2920,383 L2960,382 L3000,386 L3040,394 L3080,406 L3120,419 L3160,433 L3200,445" fill="none" stroke="#7fdcff" stroke-opacity=".35" stroke-width="1.5"/></g><g class="kwv" style="animation-duration:60s"><path d="M0,569 L40,570 L80,568 L120,564 L160,558 L200,550 L240,540 L280,529 L320,517 L360,505 L400,493 L440,483 L480,474 L520,468 L560,464 L600,463 L640,464 L680,467 L720,472 L760,479 L800,486 L840,493 L880,501 L920,507 L960,513 L1000,518 L1040,522 L1080,525 L1120,527 L1160,529 L1200,531 L1240,534 L1280,537 L1320,540 L1360,544 L1400,549 L1440,554 L1480,559 L1520,564 L1560,567 L1600,569 L1640,570 L1680,568 L1720,564 L1760,558 L1800,550 L1840,540 L1880,529 L1920,517 L1960,505 L2000,493 L2040,483 L2080,474 L2120,468 L2160,464 L2200,463 L2240,464 L2280,467 L2320,472 L2360,479 L2400,486 L2440,493 L2480,501 L2520,507 L2560,513 L2600,518 L2640,522 L2680,525 L2720,527 L2760,529 L2800,531 L2840,534 L2880,537 L2920,540 L2960,544 L3000,549 L3040,554 L3080,559 L3120,564 L3160,567 L3200,569 L3200,1000 L0,1000 Z" fill="#0f97a6" fill-opacity="0.26"/><path d="M0,569 L40,570 L80,568 L120,564 L160,558 L200,550 L240,540 L280,529 L320,517 L360,505 L400,493 L440,483 L480,474 L520,468 L560,464 L600,463 L640,464 L680,467 L720,472 L760,479 L800,486 L840,493 L880,501 L920,507 L960,513 L1000,518 L1040,522 L1080,525 L1120,527 L1160,529 L1200,531 L1240,534 L1280,537 L1320,540 L1360,544 L1400,549 L1440,554 L1480,559 L1520,564 L1560,567 L1600,569 L1640,570 L1680,568 L1720,564 L1760,558 L1800,550 L1840,540 L1880,529 L1920,517 L1960,505 L2000,493 L2040,483 L2080,474 L2120,468 L2160,464 L2200,463 L2240,464 L2280,467 L2320,472 L2360,479 L2400,486 L2440,493 L2480,501 L2520,507 L2560,513 L2600,518 L2640,522 L2680,525 L2720,527 L2760,529 L2800,531 L2840,534 L2880,537 L2920,540 L2960,544 L3000,549 L3040,554 L3080,559 L3120,564 L3160,567 L3200,569" fill="none" stroke="#7fdcff" stroke-opacity=".35" stroke-width="1.5"/></g><g class="kwv" style="animation-duration:38s"><path d="M0,643 L40,643 L80,639 L120,632 L160,622 L200,611 L240,599 L280,587 L320,578 L360,571 L400,568 L440,569 L480,575 L520,584 L560,596 L600,611 L640,626 L680,642 L720,655 L760,666 L800,674 L840,677 L880,676 L920,671 L960,662 L1000,651 L1040,638 L1080,625 L1120,612 L1160,602 L1200,595 L1240,591 L1280,590 L1320,593 L1360,600 L1400,608 L1440,617 L1480,626 L1520,635 L1560,640 L1600,643 L1640,643 L1680,639 L1720,632 L1760,622 L1800,611 L1840,599 L1880,587 L1920,578 L1960,571 L2000,568 L2040,569 L2080,575 L2120,584 L2160,596 L2200,611 L2240,626 L2280,642 L2320,655 L2360,666 L2400,674 L2440,677 L2480,676 L2520,671 L2560,662 L2600,651 L2640,638 L2680,625 L2720,612 L2760,602 L2800,595 L2840,591 L2880,590 L2920,593 L2960,600 L3000,608 L3040,617 L3080,626 L3120,635 L3160,640 L3200,643 L3200,1000 L0,1000 Z" fill="#0a4f78" fill-opacity="0.4"/><path d="M0,643 L40,643 L80,639 L120,632 L160,622 L200,611 L240,599 L280,587 L320,578 L360,571 L400,568 L440,569 L480,575 L520,584 L560,596 L600,611 L640,626 L680,642 L720,655 L760,666 L800,674 L840,677 L880,676 L920,671 L960,662 L1000,651 L1040,638 L1080,625 L1120,612 L1160,602 L1200,595 L1240,591 L1280,590 L1320,593 L1360,600 L1400,608 L1440,617 L1480,626 L1520,635 L1560,640 L1600,643 L1640,643 L1680,639 L1720,632 L1760,622 L1800,611 L1840,599 L1880,587 L1920,578 L1960,571 L2000,568 L2040,569 L2080,575 L2120,584 L2160,596 L2200,611 L2240,626 L2280,642 L2320,655 L2360,666 L2400,674 L2440,677 L2480,676 L2520,671 L2560,662 L2600,651 L2640,638 L2680,625 L2720,612 L2760,602 L2800,595 L2840,591 L2880,590 L2920,593 L2960,600 L3000,608 L3040,617 L3080,626 L3120,635 L3160,640 L3200,643" fill="none" stroke="#7fdcff" stroke-opacity=".35" stroke-width="1.5"/></g><g class="kwv" style="animation-duration:72s"><path d="M0,755 L40,743 L80,729 L120,713 L160,699 L200,689 L240,684 L280,684 L320,689 L360,697 L400,705 L440,713 L480,718 L520,719 L560,716 L600,710 L640,704 L680,698 L720,696 L760,698 L800,705 L840,717 L880,731 L920,747 L960,761 L1000,771 L1040,776 L1080,776 L1120,771 L1160,763 L1200,755 L1240,747 L1280,742 L1320,741 L1360,744 L1400,750 L1440,756 L1480,762 L1520,764 L1560,762 L1600,755 L1640,743 L1680,729 L1720,713 L1760,699 L1800,689 L1840,684 L1880,684 L1920,689 L1960,697 L2000,705 L2040,713 L2080,718 L2120,719 L2160,716 L2200,710 L2240,704 L2280,698 L2320,696 L2360,698 L2400,705 L2440,717 L2480,731 L2520,747 L2560,761 L2600,771 L2640,776 L2680,776 L2720,771 L2760,763 L2800,755 L2840,747 L2880,742 L2920,741 L2960,744 L3000,750 L3040,756 L3080,762 L3120,764 L3160,762 L3200,755 L3200,1000 L0,1000 Z" fill="#063248" fill-opacity="0.7"/><path d="M0,755 L40,743 L80,729 L120,713 L160,699 L200,689 L240,684 L280,684 L320,689 L360,697 L400,705 L440,713 L480,718 L520,719 L560,716 L600,710 L640,704 L680,698 L720,696 L760,698 L800,705 L840,717 L880,731 L920,747 L960,761 L1000,771 L1040,776 L1080,776 L1120,771 L1160,763 L1200,755 L1240,747 L1280,742 L1320,741 L1360,744 L1400,750 L1440,756 L1480,762 L1520,764 L1560,762 L1600,755 L1640,743 L1680,729 L1720,713 L1760,699 L1800,689 L1840,684 L1880,684 L1920,689 L1960,697 L2000,705 L2040,713 L2080,718 L2120,719 L2160,716 L2200,710 L2240,704 L2280,698 L2320,696 L2360,698 L2400,705 L2440,717 L2480,731 L2520,747 L2560,761 L2600,771 L2640,776 L2680,776 L2720,771 L2760,763 L2800,755 L2840,747 L2880,742 L2920,741 L2960,744 L3000,750 L3040,756 L3080,762 L3120,764 L3160,762 L3200,755" fill="none" stroke="#7fdcff" stroke-opacity=".35" stroke-width="1.5"/></g><g class="kwv" style="animation-duration:52s"><path d="M0,867 L40,876 L80,883 L120,888 L160,890 L200,889 L240,886 L280,880 L320,872 L360,862 L400,852 L440,843 L480,834 L520,828 L560,823 L600,822 L640,822 L680,825 L720,830 L760,837 L800,843 L840,850 L880,856 L920,860 L960,862 L1000,862 L1040,860 L1080,855 L1120,850 L1160,844 L1200,837 L1240,832 L1280,827 L1320,825 L1360,825 L1400,827 L1440,832 L1480,839 L1520,848 L1560,857 L1600,867 L1640,876 L1680,883 L1720,888 L1760,890 L1800,889 L1840,886 L1880,880 L1920,872 L1960,862 L2000,852 L2040,843 L2080,834 L2120,828 L2160,823 L2200,822 L2240,822 L2280,825 L2320,830 L2360,837 L2400,843 L2440,850 L2480,856 L2520,860 L2560,862 L2600,862 L2640,860 L2680,855 L2720,850 L2760,844 L2800,837 L2840,832 L2880,827 L2920,825 L2960,825 L3000,827 L3040,832 L3080,839 L3120,848 L3160,857 L3200,867 L3200,1000 L0,1000 Z" fill="#03182a" fill-opacity="0.92"/><path d="M0,867 L40,876 L80,883 L120,888 L160,890 L200,889 L240,886 L280,880 L320,872 L360,862 L400,852 L440,843 L480,834 L520,828 L560,823 L600,822 L640,822 L680,825 L720,830 L760,837 L800,843 L840,850 L880,856 L920,860 L960,862 L1000,862 L1040,860 L1080,855 L1120,850 L1160,844 L1200,837 L1240,832 L1280,827 L1320,825 L1360,825 L1400,827 L1440,832 L1480,839 L1520,848 L1560,857 L1600,867 L1640,876 L1680,883 L1720,888 L1760,890 L1800,889 L1840,886 L1880,880 L1920,872 L1960,862 L2000,852 L2040,843 L2080,834 L2120,828 L2160,823 L2200,822 L2240,822 L2280,825 L2320,830 L2360,837 L2400,843 L2440,850 L2480,856 L2520,860 L2560,862 L2600,862 L2640,860 L2680,855 L2720,850 L2760,844 L2800,837 L2840,832 L2880,827 L2920,825 L2960,825 L3000,827 L3040,832 L3080,839 L3120,848 L3160,857 L3200,867" fill="none" stroke="#7fdcff" stroke-opacity=".35" stroke-width="1.5"/></g></svg><div class="kstars"></div><div class="kshade"></div></div>
+<header class="topbar glass">
+  <a class="brand" href="/" aria-label="Kairo home"><span class="mark">K</span> KAIRO <span class="brand-note">/ JOB SEARCH AGENTS</span></a>
+  <div class="views" role="tablist" aria-label="Main sections">
+    <button class="view-tab on" role="tab" data-v="assistant" aria-selected="true">Assistant</button>
+    <button class="view-tab" role="tab" data-v="fresh" aria-selected="false">24-Hour Jobs <span id="freshcount" class="count"></span></button>
+    <button class="view-tab" role="tab" data-v="jobs" aria-selected="false">Jobs <span id="jobcount" class="count"></span></button>
+    <button class="view-tab" role="tab" data-v="apps" aria-selected="false">Resume <span id="appcount" class="count"></span></button>
+    <button class="view-tab" role="tab" data-v="mail" aria-selected="false">Application Dashboard <span id="mailcount" class="count"></span></button>
+  </div>
+  <nav>
+    <button id="voicebtn" class="quiet icon" type="button" title="Voice: say “Hey Kairo” (switch listening on), or hold to talk" aria-label="Voice assistant" aria-pressed="false">🎙</button>
+    <button id="themebtn" class="quiet icon" type="button" title="Switch light / dark theme" aria-label="Switch light or dark theme">◐</button>
+    <span id="mode" class="pill" title="">DEMO</span>
+    <button id="signin" class="quiet">Owner sign in</button>
+    <button id="logout" class="quiet" hidden>Sign out</button>
+  </nav>
+</header>
+<div id="demo-banner" class="demo-note" hidden><span class="pill green">DEMO MODE</span><p id="demo-limits" class="muted demo-limits"></p><p id="demo-text">job search and job analysis are real &ndash; live postings from employer job boards, screened and analyzed by the real agents. Only the candidate is synthetic: the resume builder uses a fictional master dataset (Alex Rivera) stored in JSON format. Nothing is ever submitted to an employer.</p></div>
+
+<!-- ============ ASSISTANT (supervisor chat with routing / trace / sources) ============ -->
+<main id="view-assistant" class="view on chatgrid">
+  <section id="chat">
+    <div class="examples">
+      <button class="ex quiet" data-q="Daily run: find 80 internships I am eligible for and build tailored resumes for the top 10.">Daily run (80 jobs)</button>
+      <button class="ex quiet" data-q="Find software engineering internships in the United States posted in the last 30 days.">Find internships</button>
+      <button class="ex quiet" data-q="Which companies in the knowledge base ask for PyTorch and mention visa sponsorship? Cite the postings.">RAG: PyTorch + sponsorship</button>
+      <button class="ex quiet" data-q="What is the latest news this week about tech internship hiring in 2026?">Live web</button>
+      <button class="ex quiet" data-q="How does ATS keyword matching treat abbreviations like NLP, and why does the exact job title matter?">Playbook</button>
+      <button id="newchat" class="quiet" title="Start a new conversation">New chat</button>
+    </div>
+    <div id="messages" aria-live="polite">
+      <div class="msg bot intro">Hi, I'm Kairo. Ask me to find internships, analyze a job, or tailor a resume.<span class="kinfo"><button type="button" class="kinfo-btn" aria-label="What Kairo can do" aria-expanded="false">i</button><span class="kinfo-pop" role="tooltip">I coordinate four agents: <b>job search</b> (live employer job boards), <b>knowledge</b> (RAG over 857 real postings + the Kairo playbook), <b>JD analyzer</b> (ATS keywords + work-authorization screening) and <b>resume</b> (builds and scores tailored resumes). Paste a job URL, a job description, or <code>Resume:</code> … <code>Job:</code> … to try the analysis agents here.<span id="kstat-chat" class="kstat" hidden></span></span></span></div>
+    </div>
+    <form id="ask">
+      <textarea id="q" rows="2" placeholder="Ask Kairo… (Enter to send, Shift+Enter for a new line, or tap the mic)" required></textarea>
+      <div class="ask-tools">
+        <button id="mic" class="quiet icon" type="button" title="Speak instead of typing" aria-label="Voice input" aria-pressed="false">🎙</button>
+        <button id="upload-chat" class="quiet icon" type="button" title="Upload a screenshot, image or PDF of a job post" aria-label="Upload a job screenshot or PDF">⤒</button>
+        <button id="send" class="primary" type="submit">Send ↗</button>
+      </div>
+    </form>
+  </section>
+  <aside id="side">
+    <div class="tabs"><button class="tab on" data-p="route">Routing</button><button class="tab" data-p="trace">Trace</button><button class="tab" data-p="sources">Sources</button><button class="tab" data-p="jobs">Run</button><button class="tab" data-p="memory">Memory <span id="memcount" class="count"></span></button></div>
+    <div id="route" class="panel on"><p class="muted">Each turn shows which agents ran, which LLM provider each step used, and why.</p></div>
+    <div id="trace" class="panel"><p class="muted">Orchestration events stream here as they happen.</p></div>
+    <div id="sources" class="panel"><p class="muted">Retrieved chunks and live results with their source ids.</p></div>
+    <div id="jobs" class="panel"><p class="muted">A chat daily run lists its jobs here (they are also added to the Jobs board).</p></div>
+    <div id="memory" class="panel"><p class="muted small">What Kairo remembers across conversations, restarts and redeploys (stored in Firestore). Say "remember …" or "forget …" in the chat, or edit here.</p>
+      <form id="memform" class="memform"><input id="memtext" type="text" maxlength="300" placeholder="e.g. Never show me PhD-only roles"><button class="quiet" type="submit">Save</button></form>
+      <ul id="memlist" class="memlist"></ul></div>
+    <div id="meta" class="muted small"></div>
+  </aside>
+</main>
+
+<!-- ============ 24-HOUR JOBS: the daily 6 AM run, prepared before 8 AM ============ -->
+<main id="view-fresh" class="view">
+  <div class="workspace-heading">
+    <div><p class="eyebrow"><span class="dot"></span>DAILY RUN · 6:00 AM PACIFIC</p><h2>24-Hour Jobs<span class="kinfo"><button type="button" class="kinfo-btn" aria-label="About 24-Hour Jobs" aria-expanded="false">i</button><span class="kinfo-pop" role="tooltip">Postings from the last 24 hours (verified posting time), analyzed and given a tailored resume one at a time. Then the <b>supervising agent</b> decides apply / skip / hold and Kairo applies right away, ahead of everything else - no approval needed when auto-apply is on. 24 hours after a job was posted it moves to the Resume page.<span id="kstat-fresh" class="kstat" hidden></span></span></span></h2>
+      <div class="autorow"><label><input type="checkbox" id="auto24"> Auto-apply 24-hour jobs (no approval)</label></div></div>
+    <div class="kpis" id="freshkpis"></div>
+  </div>
+  <div class="heading-actions fresh-actions">
+    <button id="dailyrun" class="primary">Run now ↗</button>
+    <button id="dailypause" class="quiet">Pause daily run</button>
+    <button id="dailyretry" class="quiet" hidden>Retry failed</button>
+  </div>
+  <p id="freshstatus" class="status" role="status" aria-live="polite"></p>
+  <div id="freshactivity" class="live glass" hidden><span class="pulse"></span><span id="freshactivitytext"></span></div>
+  <div id="freshboard" class="board five pipeline"></div>
+  <details id="freshrun" class="glass runbox"><summary>Last daily run</summary><div id="freshrunbody" class="muted small"></div></details>
+</main>
+
+<!-- ============ JOBS: screening board ============ -->
+<main id="view-jobs" class="view">
+  <div class="workspace-heading">
+    <div><p class="eyebrow"><span class="dot"></span>JOB SCREENING</p><h2>Jobs board<span class="kinfo"><button type="button" class="kinfo-btn" aria-label="About the Jobs board" aria-expanded="false">i</button><span class="kinfo-pop" role="tooltip">Columns describe screening of the posting against your profile - not an employer's decision.<span id="kstat-jobs" class="kstat" hidden></span></span></span></h2></div>
+    <div class="heading-actions">
+      <button id="upload-jobs" class="apply" title="Screenshots, images or PDFs of job posts - several at once; every PDF page is read">Upload screenshots / PDFs</button>
+      <button id="analyzeall" class="apply" title="Analyze every Pending card on the server (keeps running if you close the page)">Analyze all</button>
+      <button id="findjobs" class="primary" title="Job-search agent: 7 internship feeds + web search, every description screened for eligibility">Find new jobs ↗</button></div>
+  </div>
+  <div class="filters">
+    <div class="filter-search"><label for="jq">Filter</label><input id="jq" type="search" placeholder="Company, title, location or skill"></div>
+    <div><label for="jfam">Role family</label><select id="jfam"><option value="">All roles</option><option value="fde">Forward Deployed</option><option value="ai">AI / ML</option>
+      <option value="swe">Software</option><option value="data_eng">Data Eng</option><option value="data_science">Data Science</option>
+      <option value="fullstack">Full-Stack</option><option value="quant">Quant</option></select></div>
+  </div>
+  <p id="aaprogress" class="status" role="status" aria-live="polite" hidden></p>
+  <p id="searchstatus" class="status" role="status" aria-live="polite"></p>
+  <p id="boardsummary" class="board-summary muted"></p>
+  <div id="jobboard" class="board four"></div>
+</main>
+
+<!-- ============ RESUME: resumes + auto-apply ============ -->
+<main id="view-apps" class="view">
+  <div class="workspace-heading">
+    <div><p class="eyebrow"><span class="dot"></span>RESUMES &amp; AUTO-APPLY</p><h2>Resume board<span class="kinfo"><button type="button" class="kinfo-btn" aria-label="About the Resume board" aria-expanded="false">i</button><span class="kinfo-pop" role="tooltip">Build tailored resumes (one at a time, exactly like a single build). The agent then prepares applications on Greenhouse, Lever and Ashby: it fills the form, answers new questions from your records and <b>submits</b> (30 a day, one per company per week). Turn off auto-submit to approve each one first. Anything it cannot finish goes to <b>Needs you</b> with the reason. For sites that block the cloud agent, use Kairo Fill in your own Chrome.<span id="kstat-apps" class="kstat" hidden></span></span></span></h2>
+      <div class="autorow"><label><input type="checkbox" id="autosubmit"> Submit automatically (no approval)</label>
+        <button id="onetimebtn" class="quiet small" title="Answers to legal and consent questions used on every application">Standard answers</button>
+        <a class="kfill" href="/fill/install" target="_blank" rel="noopener" title="Chrome extension: applies to prepared jobs from your own browser">Kairo Fill (Chrome) ↗</a>
+        <span id="onetimewarn" class="hint" hidden>· please confirm your standard answers once</span></div></div>
+    <div class="heading-actions">
+      <button id="undobuild" class="quiet" title="Delete every resume you have not applied with; those jobs go back to Analyzed">Undo Build all</button>
+      <button id="buildall" class="apply" title="Build a tailored resume for every Analyzed job - one at a time on the server">Build all resumes</button>
+      <button id="applyall" class="apply" title="Apply to every good-fit Resume Ready job">Apply to all</button>
+      <button id="approveall" class="primary" hidden title="Submit every prepared application - only after you confirm the list">Approve all prepared ↗</button></div>
+  </div>
+  <p id="bprogress" class="status" role="status" aria-live="polite" hidden></p>
+  <p id="approgress" class="status" role="status" aria-live="polite" hidden></p>
+  <p id="subprogress" class="status" role="status" aria-live="polite" hidden></p>
+  <p id="appstatus" class="status" role="status" aria-live="polite"></p>
+  <div id="appboard" class="board four"></div>
+</main>
+
+<!-- ============ APPLICATION DASHBOARD: what employers replied (Gmail, read-only) ============ -->
+<main id="view-mail" class="view">
+  <div class="workspace-heading">
+    <div><p class="eyebrow"><span class="dot"></span>APPLICATION DASHBOARD · <span id="mailbox-label">owner@example.com</span></p><h2>Application Dashboard<span class="kinfo"><button type="button" class="kinfo-btn" aria-label="About the Application Dashboard" aria-expanded="false">i</button><span class="kinfo-pop" role="tooltip">Cards move when an employer emails you (Gmail, read-only; your own sent mail is ignored). Interview times and deadlines go to your Google Calendar. Every move can be undone.<span id="kstat-mail" class="kstat" hidden></span></span></span></h2></div>
+    <div class="heading-actions"><button id="mailconnect" class="apply" hidden>Connect</button><button id="mailsync" class="primary">Check email now</button></div>
+  </div>
+  <p id="mailstatus" class="status" role="status" aria-live="polite"></p>
+  <div id="mailboard" class="board five"></div>
+</main>
+<input id="filepick" type="file" accept="image/png,image/jpeg,image/webp,image/gif,application/pdf" multiple hidden>
+
+<!-- voice: listening state (only while you switched it on) -->
+<div id="voicepanel" class="voicepanel glass" hidden role="dialog" aria-label="Kairo voice">
+  <div class="vp-head"><b>Kairo voice</b><button id="vp-close" class="quiet small" aria-label="Close voice panel">×</button></div>
+  <label class="vp-row"><input type="checkbox" id="vp-wake"> Listen for “Hey Kairo” on every screen</label>
+  <button id="vp-talk" class="primary vp-talk">Hold to talk</button>
+  <p id="vp-status" class="muted small">Off. Nothing is recorded until you switch listening on or hold the button.</p>
+  <p class="muted tiny">Voice can open pages, search, answer and read things out. It can never approve or submit an application.</p>
+</div>
+
+<!-- one-line live agent status (real events, measured time) -->
+<div id="agentbar" class="agentbar" role="status" aria-live="polite"><span class="dot idle"></span><span id="agenttext">Idle</span></div>
+
+<dialog id="detail"><div class="dialog-heading"><h2 id="detail-title">Details</h2><button id="detail-close" class="quiet" aria-label="Close details">Close ×</button></div><div id="detail-body" class="detail-body"></div></dialog>
+
+<dialog id="login">
+  <form id="loginform" method="dialog">
+    <div class="dialog-heading"><h2>Owner sign in</h2><button type="button" id="login-close" class="quiet">Close ×</button></div>
+    <p class="hint">Kairo is private: only the owner account can sign in.</p>
+    <label for="lu">Username</label><input id="lu" autocomplete="username" required>
+    <label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" required>
+    <div class="review-actions"><button type="submit" class="primary">Sign in</button></div>
+    <p id="lerr" class="err"></p>
+  </form>
+</dialog>
+<dialog id="onetimedlg" class="glass"><form method="dialog" id="onetimeform"><h3>Standard answers</h3>
+  <p class="hint">Used for these questions on every application. Kairo never guesses them - check each one.</p><div id="onetimefields"></div>
+  <div class="heading-actions"><button value="cancel" class="quiet">Cancel</button><button id="onetimesave" value="save" class="primary">Save</button></div></form></dialog>
+<script src="/static/info.js?v=20261120a"></script>
+<script src="/static/app.js?v=20261120a"></script>
+<script src="/static/board.js?v=20261120a"></script>
+<script src="/static/v3.js?v=20261120a"></script>
+<script src="/static/kairo.js?v=20261120a"></script>
+</body>
+</html>
